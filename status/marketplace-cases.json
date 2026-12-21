@@ -1,0 +1,25 @@
+{
+ "site": "marketplace",
+ "kind": "cases",
+ "checkedAt": "2026-12-21T21:46:58.312Z",
+ "counts": {
+  "ok": 51,
+  "no-stock": 13
+ },
+ "problems": [],
+ "noStock": [
+  "strangifier-cosmetic",
+  "strangifier-uncraftable",
+  "chemistry-collectors-festive",
+  "weapon-golden-frying-pan",
+  "weapon-collectors",
+  "skin-strange",
+  "skin-strange-killstreak",
+  "skin-unusual",
+  "war-paint-strange",
+  "unusual",
+  "unusual-strange",
+  "genuine-strange",
+  "self-made"
+ ]
+}

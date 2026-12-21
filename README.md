@@ -1,0 +1,73 @@
+# TF2 trading links
+
+How TF2 trading sites build the link to an item's page: the rules, the exceptions, and a way to check
+that they still hold.
+
+The sites don't agree on what an item is called. backpack.tf says a Strange Rocket Launcher is item
+`18`, Marketplace.tf sells it as `205`. The wrong code usually doesn't give an error. It opens a page
+with the right name and nothing for sale, so mistakes are easy to miss.
+
+## What's here
+
+| | |
+|---|---|
+| [docs/item-model.md](docs/item-model.md) | Item codes (SKUs) and why one item can have several |
+| [docs/backpack-tf.md](docs/backpack-tf.md) | backpack.tf `/stats/` links and the data on its pages |
+| [docs/marketplace-tf.md](docs/marketplace-tf.md) | Marketplace.tf rules and exceptions |
+| [docs/other-sites.md](docs/other-sites.md) | PriceDB, STN.tf, Mannco.store, Steam Market and others |
+| [data/defindex-map.json](data/defindex-map.json) | Which code to use, as data for your own project |
+| [data/cases.json](data/cases.json) | Test items: backpack.tf's data in, expected link out |
+| [status/](status) | Result of the last live check |
+
+## Status
+
+| Site | State | Last checked |
+|---|---|---|
+| Marketplace.tf | Verified: 64 test items and all 379 skins, War Paints and numbered crates | 2026-12-22 |
+| PriceDB | Partly checked | 2026-12-22 |
+| backpack.tf | Page data checked, links partly | 2026-12-22 |
+| STN.tf | Partly checked, exceptions known but not worked out | 2026-12-22 |
+| Mannco.store, Steam Market, Gladiator.tf, Archivist.tf, next.backpack.tf | Not verified | |
+
+## Use it in a project
+
+There is no library, so it works from any language. Write your own link builder, then:
+
+1. Copy `data/defindex-map.json` into your project and follow the order in
+   [docs/marketplace-tf.md](docs/marketplace-tf.md#which-defindex).
+2. Copy `data/cases.json` into your tests. For each case, build the link from `backpack.data` and
+   `backpack.title`, and compare it with `marketplace.sku`. `null` means that there should be no link.
+
+## Check it again
+
+Do this after a TF2 update, or when a link looks wrong. Needs Node.js 24 or newer.
+
+1. `npm run update-data` refreshes the codes from the TF2 item schema.
+2. `npm run verify` writes `out/verify-marketplace.js`. Add `-- --sweep` to check every skin, War
+   Paint and crate instead of the test items.
+3. Open <https://marketplace.tf>, paste that file into the DevTools console and wait (about 20 seconds,
+   or 90 for the sweep).
+4. Run `copy(tradingLinksReport)` in the console and save it as `report.json`.
+5. `npm run verify -- report.json` lists problems and changes since the last check, and updates `status/`.
+
+The check runs in the browser because Marketplace.tf and backpack.tf turn away scripts.
+
+| Result | Meaning |
+|---|---|
+| `ok` | The right item, in stock |
+| `no-stock` | The right item by name, but nothing for sale, so its code isn't confirmed by a listing |
+| `fail` | Another item, or a code listed as wrong now works: the site changed, update the rules |
+| `not-checked` | The page couldn't be read. Never counts as a pass |
+
+To add a test item, open its backpack.tf page, paste `tools/capture-bptf.js` into the console, and add
+the output to `data/cases.json` with the expected Marketplace.tf code and title.
+
+`npm test` checks the data and the checker without going online.
+
+## Credits
+
+Several exceptions (Genuine promo items, crate series, Chemistry Set series) come from
+[node-tf2-schema](https://github.com/TF2Autobot/node-tf2-schema) by TF2Autobot (MIT). The other codes
+come from [schema.autobot.tf](https://schema.autobot.tf).
+
+Not affiliated with Valve or any of these sites.

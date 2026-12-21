@@ -1,0 +1,13 @@
+{
+  "name": "tf2-trading-links",
+  "version": "1.0.0",
+  "private": true,
+  "description": "How TF2 trading sites build their item links: rules, exceptions, test cases and a checker.",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test \"test/**/*.test.js\"",
+    "verify": "node tools/verify.mjs",
+    "update-data": "node tools/update-data.mjs"
+  }
+}

@@ -1,0 +1,949 @@
+{
+ "generatedAt": "2026-12-21",
+ "stockWeapons": {
+  "0": 190,
+  "1": 191,
+  "2": 192,
+  "3": 193,
+  "4": 194,
+  "5": 195,
+  "6": 196,
+  "7": 197,
+  "8": 198,
+  "9": 199,
+  "10": 199,
+  "11": 199,
+  "12": 199,
+  "13": 200,
+  "14": 201,
+  "15": 202,
+  "16": 203,
+  "17": 204,
+  "18": 205,
+  "19": 206,
+  "20": 207,
+  "21": 208,
+  "22": 209,
+  "23": 209,
+  "24": 210,
+  "25": 737,
+  "29": 211,
+  "30": 212,
+  "735": 736
+ },
+ "skins": {
+  "0": {
+   "Pistol": 15013
+  },
+  "1": {
+   "Rocket Launcher": 15014
+  },
+  "2": {
+   "Medi Gun": 15010
+  },
+  "3": {
+   "Revolver": 15011
+  },
+  "4": {
+   "Stickybomb Launcher": 15012
+  },
+  "5": {
+   "Medi Gun": 15008
+  },
+  "6": {
+   "Rocket Launcher": 15006
+  },
+  "7": {
+   "Sniper Rifle": 15007
+  },
+  "8": {
+   "Stickybomb Launcher": 15009
+  },
+  "9": {
+   "Flame Thrower": 15005
+  },
+  "10": {
+   "Minigun": 15004
+  },
+  "11": {
+   "Scattergun": 15002
+  },
+  "12": {
+   "Shotgun": 15003
+  },
+  "13": {
+   "SMG": 15001
+  },
+  "14": {
+   "Sniper Rifle": 15000
+  },
+  "15": {
+   "Scattergun": 15015
+  },
+  "16": {
+   "Shotgun": 15016
+  },
+  "17": {
+   "Flame Thrower": 15017
+  },
+  "18": {
+   "Pistol": 15018
+  },
+  "19": {
+   "Sniper Rifle": 15019
+  },
+  "20": {
+   "Minigun": 15020
+  },
+  "21": {
+   "Scattergun": 15021
+  },
+  "22": {
+   "SMG": 15022
+  },
+  "23": {
+   "Sniper Rifle": 15023
+  },
+  "24": {
+   "Stickybomb Launcher": 15024
+  },
+  "25": {
+   "Medi Gun": 15025
+  },
+  "26": {
+   "Minigun": 15026
+  },
+  "27": {
+   "Revolver": 15027
+  },
+  "28": {
+   "Rocket Launcher": 15028
+  },
+  "29": {
+   "Scattergun": 15029
+  },
+  "30": {
+   "Flame Thrower": 15030
+  },
+  "31": {
+   "Minigun": 15031
+  },
+  "32": {
+   "SMG": 15032
+  },
+  "33": {
+   "Sniper Rifle": 15033
+  },
+  "34": {
+   "Flame Thrower": 15034
+  },
+  "35": {
+   "Pistol": 15035
+  },
+  "36": {
+   "Scattergun": 15036
+  },
+  "37": {
+   "SMG": 15037
+  },
+  "38": {
+   "Stickybomb Launcher": 15038
+  },
+  "39": {
+   "Medi Gun": 15039
+  },
+  "40": {
+   "Minigun": 15040
+  },
+  "41": {
+   "Pistol": 15041
+  },
+  "42": {
+   "Revolver": 15042
+  },
+  "43": {
+   "Rocket Launcher": 15043
+  },
+  "44": {
+   "Shotgun": 15044
+  },
+  "45": {
+   "Stickybomb Launcher": 15045
+  },
+  "46": {
+   "Pistol": 15046
+  },
+  "47": {
+   "Shotgun": 15047
+  },
+  "48": {
+   "Stickybomb Launcher": 15048
+  },
+  "49": {
+   "Flame Thrower": 15049
+  },
+  "50": {
+   "Medi Gun": 15050
+  },
+  "51": {
+   "Revolver": 15051
+  },
+  "52": {
+   "Rocket Launcher": 15052
+  },
+  "53": {
+   "Scattergun": 15053
+  },
+  "54": {
+   "Flame Thrower": 15054
+  },
+  "55": {
+   "Minigun": 15055
+  },
+  "56": {
+   "Pistol": 15056
+  },
+  "57": {
+   "Rocket Launcher": 15057
+  },
+  "58": {
+   "SMG": 15058
+  },
+  "59": {
+   "Sniper Rifle": 15059
+  },
+  "60": {
+   "Flame Thrower": 15066,
+   "Wrench": 15074,
+   "Grenade Launcher": 15077,
+   "Rocket Launcher": 15081,
+   "Stickybomb Launcher": 15082,
+   "Shotgun": 15085
+  },
+  "61": {
+   "Pistol": 15061,
+   "Flame Thrower": 15068,
+   "Scattergun": 15069,
+   "Wrench": 15073,
+   "Minigun": 15088
+  },
+  "62": {
+   "Flame Thrower": 15067,
+   "Sniper Rifle": 15070,
+   "Stickybomb Launcher": 15083,
+   "Minigun": 15087
+  },
+  "63": {
+   "Pistol": 15060,
+   "Revolver": 15064,
+   "Scattergun": 15065,
+   "Grenade Launcher": 15079,
+   "Stickybomb Launcher": 15084,
+   "Minigun": 15086
+  },
+  "64": {
+   "Revolver": 15062,
+   "Sniper Rifle": 15071,
+   "Wrench": 15075,
+   "Knife": 15080
+  },
+  "65": {
+   "Revolver": 15063,
+   "Sniper Rifle": 15072,
+   "SMG": 15076,
+   "Medi Gun": 15078
+  },
+  "66": {
+   "Flame Thrower": 15089,
+   "Sniper Rifle": 15111
+  },
+  "67": {
+   "Flame Thrower": 15090,
+   "Grenade Launcher": 15091,
+   "Sniper Rifle": 15112
+  },
+  "68": {
+   "Grenade Launcher": 15092,
+   "Stickybomb Launcher": 15113
+  },
+  "69": {
+   "Knife": 15094,
+   "Pistol": 15100,
+   "Rocket Launcher": 15104,
+   "Scattergun": 15106,
+   "SMG": 15110
+  },
+  "70": {
+   "Knife": 15095,
+   "Minigun": 15098,
+   "Pistol": 15101,
+   "Rocket Launcher": 15105
+  },
+  "71": {
+   "Knife": 15096
+  },
+  "72": {
+   "Medi Gun": 15097,
+   "Revolver": 15103,
+   "Scattergun": 15107,
+   "Shotgun": 15109
+  },
+  "73": {
+   "Minigun": 15099
+  },
+  "74": {
+   "Pistol": 15102,
+   "Scattergun": 15108
+  },
+  "75": {
+   "Wrench": 15114
+  },
+  "76": {
+   "Flame Thrower": 15115,
+   "Grenade Launcher": 15116,
+   "Medi Gun": 15120,
+   "Minigun": 15123,
+   "Revolver": 15127,
+   "Rocket Launcher": 15129,
+   "Scattergun": 15131,
+   "Shotgun": 15132,
+   "Sniper Rifle": 15135,
+   "Stickybomb Launcher": 15137
+  },
+  "77": {
+   "Grenade Launcher": 15117,
+   "Knife": 15119,
+   "Minigun": 15125,
+   "Revolver": 15128,
+   "Wrench": 15140
+  },
+  "78": {
+   "Knife": 15118,
+   "Medi Gun": 15121,
+   "Minigun": 15124,
+   "Pistol": 15126,
+   "Shotgun": 15133,
+   "Sniper Rifle": 15136,
+   "Stickybomb Launcher": 15138,
+   "Wrench": 15139
+  },
+  "79": {
+   "Medi Gun": 15122,
+   "Rocket Launcher": 15130,
+   "SMG": 15134
+  },
+  "80": {
+   "Flame Thrower": 15141,
+   "Grenade Launcher": 15142,
+   "Rocket Launcher": 15150
+  },
+  "81": {
+   "Knife": 15143,
+   "Medi Gun": 15145,
+   "Pistol": 15148,
+   "Revolver": 15149,
+   "SMG": 15153,
+   "Stickybomb Launcher": 15155
+  },
+  "82": {
+   "Knife": 15144,
+   "Sniper Rifle": 15154,
+   "Wrench": 15156
+  },
+  "83": {
+   "Medi Gun": 15146,
+   "Scattergun": 15157
+  },
+  "84": {
+   "Minigun": 15147,
+   "Grenade Launcher": 15158
+  },
+  "85": {
+   "Scattergun": 15151
+  },
+  "86": {
+   "Shotgun": 15152
+  }
+ },
+ "warPaints": {
+  "102": 16102,
+  "104": 16104,
+  "105": 16105,
+  "106": 16106,
+  "109": 16109,
+  "112": 16112,
+  "113": 16113,
+  "114": 16114,
+  "120": 16120,
+  "122": 16122,
+  "130": 16130,
+  "139": 16139,
+  "143": 16143,
+  "144": 16144,
+  "151": 16151,
+  "160": 16160,
+  "161": 16161,
+  "163": 16163,
+  "200": 17200,
+  "201": 17201,
+  "202": 17202,
+  "203": 17203,
+  "204": 17204,
+  "205": 17205,
+  "206": 17206,
+  "207": 17207,
+  "208": 17208,
+  "209": 17209,
+  "210": 17210,
+  "211": 17211,
+  "212": 17212,
+  "213": 17213,
+  "214": 17214,
+  "215": 17215,
+  "217": 17217,
+  "218": 17218,
+  "220": 17220,
+  "221": 17221,
+  "223": 17223,
+  "224": 17224,
+  "225": 17225,
+  "226": 17226,
+  "228": 17228,
+  "230": 17230,
+  "232": 17232,
+  "234": 17234,
+  "235": 17235,
+  "236": 17236,
+  "237": 17237,
+  "238": 17238,
+  "239": 17239,
+  "240": 17240,
+  "241": 17241,
+  "242": 17242,
+  "243": 17243,
+  "244": 17244,
+  "245": 17245,
+  "246": 17246,
+  "247": 17247,
+  "248": 17248,
+  "249": 17249,
+  "250": 17250,
+  "251": 17251,
+  "252": 17252,
+  "253": 17253,
+  "254": 17254,
+  "255": 17255,
+  "256": 17256,
+  "257": 17257,
+  "258": 17258,
+  "259": 17259,
+  "260": 17260,
+  "261": 17261,
+  "262": 17262,
+  "263": 17263,
+  "264": 17264,
+  "265": 17265,
+  "266": 17266,
+  "267": 17267,
+  "268": 17268,
+  "269": 17269,
+  "270": 17270,
+  "271": 17271,
+  "272": 17272,
+  "273": 17273,
+  "275": 17275,
+  "276": 17276,
+  "277": 17277,
+  "278": 17278,
+  "279": 17279,
+  "280": 17280,
+  "281": 17281,
+  "282": 17282,
+  "283": 17283,
+  "284": 17284,
+  "285": 17285,
+  "286": 17286,
+  "287": 17287,
+  "289": 17289,
+  "290": 17290,
+  "291": 17291,
+  "292": 17292,
+  "293": 17293,
+  "294": 17294,
+  "295": 17295,
+  "296": 17296,
+  "297": 17297,
+  "300": 16300,
+  "301": 16301,
+  "302": 16302,
+  "303": 16303,
+  "304": 16304,
+  "305": 16305,
+  "306": 16306,
+  "307": 16307,
+  "308": 16308,
+  "309": 16309,
+  "310": 16310,
+  "390": 16390,
+  "391": 16391,
+  "400": 17400,
+  "401": 17401,
+  "402": 17402,
+  "403": 17403,
+  "404": 17404,
+  "405": 17405,
+  "406": 17406,
+  "407": 17407,
+  "408": 17408,
+  "409": 17409,
+  "410": 17410,
+  "411": 17411,
+  "412": 17412,
+  "413": 17413,
+  "414": 17414,
+  "415": 17415,
+  "416": 17416,
+  "417": 17417,
+  "418": 17418,
+  "419": 17419,
+  "420": 17420,
+  "421": 17421,
+  "422": 17422,
+  "423": 17423,
+  "424": 17424,
+  "425": 17425,
+  "426": 17426,
+  "427": 17427,
+  "428": 17428,
+  "429": 17429,
+  "430": 17430,
+  "431": 17431,
+  "432": 17432,
+  "433": 17433,
+  "434": 17434,
+  "435": 17435,
+  "436": 17436,
+  "437": 17437,
+  "438": 17438,
+  "439": 17439,
+  "440": 17440,
+  "441": 17441,
+  "442": 17442
+ },
+ "strangifiers": {
+  "309": 5725,
+  "388": 5724,
+  "441": 5783,
+  "442": 5804,
+  "518": 5758,
+  "527": 5757,
+  "571": 5759,
+  "588": 5661,
+  "593": 5784,
+  "594": 5722,
+  "595": 5755,
+  "751": 5723,
+  "773": 5721,
+  "998": 5756,
+  "1098": 5754,
+  "1104": 5753
+ },
+ "crates": {
+  "5022": {
+   "1": 5022,
+   "2": 5041,
+   "3": 5022,
+   "4": 5041,
+   "5": 5045,
+   "7": 5022,
+   "8": 5041,
+   "9": 5045,
+   "10": 5045,
+   "11": 5041,
+   "12": 5022,
+   "13": 5022,
+   "14": 5041,
+   "15": 5045,
+   "16": 5045,
+   "17": 5041,
+   "18": 5022,
+   "19": 5022,
+   "20": 5041,
+   "21": 5045,
+   "23": 5022,
+   "24": 5041,
+   "25": 5045,
+   "26": 5022,
+   "27": 5041,
+   "28": 5045,
+   "29": 5045,
+   "31": 5022,
+   "32": 5041,
+   "33": 5045,
+   "34": 5022,
+   "37": 5041,
+   "38": 5045,
+   "39": 5022,
+   "41": 5045,
+   "42": 5041,
+   "43": 5022,
+   "44": 5041,
+   "45": 5045,
+   "47": 5022,
+   "49": 5041,
+   "54": 5022,
+   "55": 5045,
+   "56": 5041,
+   "57": 5022,
+   "59": 5045,
+   "71": 5041,
+   "75": 5022,
+   "76": 5041,
+   "77": 5045
+  },
+  "5734": {
+   "82": 5734,
+   "83": 5735,
+   "84": 5742,
+   "85": 5752,
+   "90": 5781,
+   "91": 5802,
+   "92": 5803,
+   "103": 5859
+  }
+ },
+ "genuinePromos": {
+  "810": 831,
+  "811": 832,
+  "812": 833,
+  "813": 834,
+  "814": 835,
+  "815": 836,
+  "816": 837,
+  "817": 838,
+  "30720": 30740,
+  "30721": 30741,
+  "30724": 30739
+ },
+ "sameItem": {
+  "743": 744,
+  "2093": 5020
+ },
+ "vintage": {
+  "294": 160
+ },
+ "chemistrySets": {
+  "strangifier": {
+   "336": 20005,
+   "343": 20005,
+   "440": 20005,
+   "541": 20001,
+   "643": 20005,
+   "645": 20005,
+   "707": 20005,
+   "878": 20005,
+   "30073": 20005,
+   "30132": 20005,
+   "30336": 20009,
+   "30337": 20009,
+   "30338": 20009,
+   "30339": 20009,
+   "30340": 20009,
+   "30341": 20009,
+   "30342": 20009,
+   "30343": 20009,
+   "30344": 20009,
+   "30345": 20009,
+   "30346": 20009,
+   "30347": 20009,
+   "30348": 20009,
+   "30349": 20009,
+   "30350": 20009,
+   "30351": 20009,
+   "30352": 20009,
+   "30353": 20009,
+   "30354": 20009,
+   "30355": 20009,
+   "30356": 20009,
+   "30357": 20009,
+   "30358": 20009,
+   "30359": 20009,
+   "30360": 20009,
+   "30361": 20009,
+   "30362": 20009,
+   "30363": 20009,
+   "30364": 20009,
+   "30365": 20009,
+   "30366": 20009,
+   "30367": 20009,
+   "30368": 20009,
+   "30369": 20009,
+   "30371": 20009,
+   "30372": 20009,
+   "30373": 20009,
+   "30374": 20009,
+   "30375": 20009,
+   "30376": 20009,
+   "30377": 20009,
+   "30378": 20009,
+   "30379": 20009
+  },
+  "strangifierDefault": 20000,
+  "collectors": {
+   "default": 20006,
+   "festive": 20007
+  }
+ },
+ "paintkits": {
+  "0": "Red Rock Roscoe",
+  "1": "Sand Cannon",
+  "2": "Wrapped Reviver",
+  "3": "Psychedelic Slugger",
+  "4": "Carpet Bomber",
+  "5": "Masked Mender",
+  "6": "Woodland Warrior",
+  "7": "Purple Range",
+  "8": "Sudden Flurry",
+  "9": "Forest Fire",
+  "10": "King of the Jungle",
+  "11": "Night Terror",
+  "12": "Backwoods Boomstick",
+  "13": "Woodsy Widowmaker",
+  "14": "Night Owl",
+  "15": "Tartan Torpedo",
+  "16": "Rustic Ruiner",
+  "17": "Barn Burner",
+  "18": "Homemade Heater",
+  "19": "Lumber From Down Under",
+  "20": "Iron Wood",
+  "21": "Country Crusher",
+  "22": "Plaid Potshotter",
+  "23": "Shot in the Dark",
+  "24": "Blasted Bombardier",
+  "25": "Reclaimed Reanimator",
+  "26": "Antique Annihilator",
+  "27": "Old Country",
+  "28": "American Pastoral",
+  "29": "Backcountry Blaster",
+  "30": "Bovine Blazemaker",
+  "31": "War Room",
+  "32": "Treadplate Tormenter",
+  "33": "Bogtrotter",
+  "34": "Earth, Sky and Fire",
+  "35": "Hickory Hole-Puncher",
+  "36": "Spruce Deuce",
+  "37": "Team Sprayer",
+  "38": "Rooftop Wrangler",
+  "39": "Civil Servant",
+  "40": "Citizen Pain",
+  "41": "Local Hero",
+  "42": "Mayor",
+  "43": "Smalltown Bringdown",
+  "44": "Civic Duty",
+  "45": "Liquid Asset",
+  "46": "Black Dahlia",
+  "47": "Lightning Rod",
+  "48": "Pink Elephant",
+  "49": "Flash Fryer",
+  "50": "Spark of Life",
+  "51": "Dead Reckoner",
+  "52": "Shell Shocker",
+  "53": "Current Event",
+  "54": "Turbine Torcher",
+  "55": "Brick House",
+  "56": "Sandstone Special",
+  "57": "Aqua Marine",
+  "58": "Low Profile",
+  "59": "Thunderbolt",
+  "60": "Autumn",
+  "61": "Nutcracker",
+  "62": "Pumpkin Patch",
+  "63": "Macabre Web",
+  "64": "Boneyard",
+  "65": "Wildwood",
+  "66": "Balloonicorn",
+  "67": "Rainbow",
+  "68": "Sweet Dreams",
+  "69": "Blue Mew",
+  "70": "Brain Candy",
+  "71": "Stabbed to Hell",
+  "72": "Flower Power",
+  "73": "Mister Cuddles",
+  "74": "Shot to Hell",
+  "75": "Torqued to Hell",
+  "76": "Coffin Nail",
+  "77": "Top Shelf",
+  "78": "Dressed to Kill",
+  "79": "High Roller's",
+  "80": "Warhawk",
+  "81": "Blitzkrieg",
+  "82": "Airwolf",
+  "83": "Corsair",
+  "84": "Butcher Bird",
+  "85": "Killer Bee",
+  "86": "Red Bear",
+  "102": "Wrapped Reviver Mk.II",
+  "104": "Carpet Bomber Mk.II",
+  "105": "Masked Mender Mk.II",
+  "106": "Woodland Warrior Mk.II",
+  "109": "Forest Fire Mk.II",
+  "112": "Backwoods Boomstick Mk.II",
+  "113": "Woodsy Widowmaker Mk.II",
+  "114": "Night Owl Mk.II",
+  "120": "Iron Wood Mk.II",
+  "122": "Plaid Potshotter Mk.II",
+  "130": "Bovine Blazemaker Mk.II",
+  "139": "Civil Servant Mk.II",
+  "143": "Smalltown Bringdown Mk.II",
+  "144": "Civic Duty Mk.II",
+  "151": "Dead Reckoner Mk.II",
+  "160": "Autumn Mk.II",
+  "161": "Nutcracker Mk.II",
+  "163": "Macabre Web Mk.II",
+  "200": "Bloom Buffed",
+  "201": "Quack Canvassed",
+  "202": "Bank Rolled",
+  "203": "Merc Stained",
+  "204": "Kill Covered",
+  "205": "Fire Glazed",
+  "206": "Pizza Polished",
+  "207": "Bonk Varnished",
+  "208": "Star Crossed",
+  "209": "Clover Camo'd",
+  "210": "Freedom Wrapped",
+  "211": "Cardboard Boxed",
+  "212": "Dream Piped",
+  "213": "Miami Element",
+  "214": "Neo Tokyo",
+  "215": "Geometrical Teams",
+  "217": "Bomber Soul",
+  "218": "Uranium",
+  "220": "Cabin Fevered",
+  "221": "Polar Surprise",
+  "223": "Hana",
+  "224": "Dovetailed",
+  "225": "Cosmic Calamity",
+  "226": "Hazard Warning",
+  "228": "Mosaic",
+  "230": "Jazzy",
+  "232": "Alien Tech",
+  "234": "Damascus and Mahogany",
+  "235": "Skull Study",
+  "236": "Haunted Ghosts",
+  "237": "Spectral Shimmered",
+  "238": "Spirit of Halloween",
+  "239": "Horror Holiday",
+  "240": "Totally Boned",
+  "241": "Electroshocked",
+  "242": "Ghost Town",
+  "243": "Tumor Toasted",
+  "244": "Calavera Canvas",
+  "245": "Snow Covered",
+  "246": "Frost Ornamented",
+  "247": "Smissmas Village",
+  "248": "Igloo",
+  "249": "Seriously Snowed",
+  "250": "Smissmas Camo",
+  "251": "Sleighin' Style",
+  "252": "Alpine",
+  "253": "Gift Wrapped",
+  "254": "Winterland Wrapped",
+  "255": "Helldriver",
+  "256": "Organ-ically Hellraised",
+  "257": "Spectrum Splattered",
+  "258": "Candy Coated",
+  "259": "Pumpkin Pied",
+  "260": "Sweet Toothed",
+  "261": "Crawlspace Critters",
+  "262": "Portal Plastered",
+  "263": "Death Deluxe",
+  "264": "Raving Dead",
+  "265": "Eyestalker",
+  "266": "Spider's Cluster",
+  "267": "Gourdy Green",
+  "268": "Mummified Mimic",
+  "269": "Spider Season",
+  "270": "Gingerbread Winner",
+  "271": "Saccharine Striped",
+  "272": "Elfin Enamel",
+  "273": "Peppermint Swirl",
+  "275": "Snow Globalization",
+  "276": "Gifting Mann's Wrapping Paper",
+  "277": "Snowflake Swirled",
+  "278": "Smissmas Spycrabs",
+  "279": "Frozen Aurora",
+  "280": "Starlight Serenity",
+  "281": "Frosty Delivery",
+  "282": "Glacial Glazed",
+  "283": "Cookie Fortress",
+  "284": "Sarsaparilla Sprayed",
+  "285": "Swashbuckled",
+  "286": "Skull Cracked",
+  "287": "Misfortunate",
+  "289": "Neon-ween",
+  "290": "Simple Spirits",
+  "291": "Broken Bones",
+  "292": "Potent Poison",
+  "293": "Searing Souls",
+  "294": "Party Phantoms",
+  "295": "Polter-Guised",
+  "296": "Kiln and Conquer",
+  "297": "Necromanced",
+  "300": "Yeti Coated",
+  "301": "Park Pigmented",
+  "302": "Mannana Peeled",
+  "303": "Macaw Masked",
+  "304": "Sax Waxed",
+  "305": "Anodized Aloha",
+  "306": "Bamboo Brushed",
+  "307": "Tiger Buffed",
+  "308": "Croc Dusted",
+  "309": "Piña Polished",
+  "310": "Leopard Printed",
+  "390": "Dragon Slayer",
+  "391": "Smissmas Sweater",
+  "400": "Ghoul Blaster",
+  "401": "Cream Corned",
+  "402": "Sunriser",
+  "403": "Sacred Slayer",
+  "404": "Metalized Soul",
+  "405": "Bonzo Gnawed",
+  "406": "Health and Hell",
+  "407": "Health and Hell (Green)",
+  "408": "Hypergon",
+  "409": "Pumpkin Plastered",
+  "410": "Chilly Autumn",
+  "411": "Steel Brushed",
+  "412": "Secretly Serviced",
+  "413": "Sky Stallion",
+  "414": "Bomb Carrier",
+  "415": "Business Class",
+  "416": "Deadly Dragon",
+  "417": "Team Serviced",
+  "418": "Warborn",
+  "419": "Pacific Peacemaker",
+  "420": "Mechanized Monster",
+  "421": "Stardust",
+  "422": "Team Detail",
+  "423": "Gobi Glazed",
+  "424": "Sleek Greek",
+  "425": "Graphite Gripped",
+  "426": "Stealth Specialist",
+  "427": "Piranha Mania",
+  "428": "Team Charged",
+  "429": "Brawler's Iron",
+  "430": "Necropolish",
+  "431": "Blackout",
+  "432": "Broken Record",
+  "433": "Sandwich Diner",
+  "434": "Beachy Boy",
+  "435": "Army Guns",
+  "436": "Taxi Cabbed",
+  "437": "Ocean Mapped",
+  "438": "Krak-coated",
+  "439": "Team Union",
+  "440": "Sideshow",
+  "441": "Storage War",
+  "442": "Die'n Dasher"
+ }
+}

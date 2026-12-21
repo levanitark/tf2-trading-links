@@ -1,0 +1,1414 @@
+{
+  "capturedAt": "2026-12-22",
+  "cases": [
+    {
+      "id": "kit-professional",
+      "backpack": {
+        "path": "/stats/Unique/Professional%20Killstreak%20Kit/Tradable/Non-Craftable/3-225",
+        "title": "Non-Craftable Professional Killstreak Your Eternal Reward Kit",
+        "data": {
+          "defindex": "6526",
+          "quality": "6",
+          "priceindex": "3-225",
+          "craftable": "0",
+          "ks_tier": "3",
+          "name": "Kit",
+          "base_name": "Kit",
+          "target_item": "Your Eternal Reward"
+        }
+      },
+      "marketplace": {
+        "sku": "6526;6;uncraftable;kt-3;td-225",
+        "title": "Professional Your Eternal Reward Kit",
+        "wrong": {
+          "6526;6;uncraftable;kt-3": "title"
+        }
+      }
+    },
+    {
+      "id": "kit-specialized",
+      "backpack": {
+        "path": "/stats/Unique/Specialized%20Killstreak%20Kit/Tradable/Non-Craftable/2-205",
+        "title": "Non-Craftable Specialized Killstreak Rocket Launcher Kit",
+        "data": {
+          "defindex": "6523",
+          "quality": "6",
+          "priceindex": "2-205",
+          "craftable": "0",
+          "ks_tier": "2",
+          "name": "Kit",
+          "base_name": "Kit",
+          "target_item": "Rocket Launcher"
+        }
+      },
+      "marketplace": {
+        "sku": "6523;6;uncraftable;kt-2;td-205",
+        "title": "Specialized Rocket Launcher Kit",
+        "wrong": {
+          "6523;6;uncraftable;kt-2": "title"
+        }
+      }
+    },
+    {
+      "id": "kit-basic",
+      "backpack": {
+        "path": "/stats/Unique/Killstreak%20Kit/Tradable/Non-Craftable/1-205",
+        "title": "Non-Craftable Killstreak Rocket Launcher Kit",
+        "data": {
+          "defindex": "6527",
+          "quality": "6",
+          "priceindex": "1-205",
+          "craftable": "0",
+          "ks_tier": "1",
+          "name": "Kit",
+          "base_name": "Kit",
+          "target_item": "Rocket Launcher"
+        }
+      },
+      "marketplace": {
+        "sku": "6527;6;uncraftable;kt-1;td-205",
+        "title": "Basic Killstreak Rocket Launcher Kit",
+        "wrong": {
+          "6527;6;uncraftable;kt-1": "title"
+        }
+      }
+    },
+    {
+      "id": "kit-basic-axtinguisher",
+      "backpack": {
+        "path": "/stats/Unique/Killstreak%20Kit/Tradable/Non-Craftable/1-38",
+        "title": "Non-Craftable Killstreak Axtinguisher Kit",
+        "data": {
+          "defindex": "6527",
+          "quality": "6",
+          "priceindex": "1-38",
+          "craftable": "0",
+          "ks_tier": "1",
+          "name": "Kit",
+          "base_name": "Kit",
+          "target_item": "Axtinguisher"
+        }
+      },
+      "marketplace": {
+        "sku": "6527;6;uncraftable;kt-1;td-38",
+        "title": "Basic Killstreak Axtinguisher Kit"
+      }
+    },
+    {
+      "id": "kit-no-target",
+      "backpack": {
+        "path": "/stats/Unique/Professional%20Killstreak%20Kit/Tradable/Non-Craftable",
+        "title": "Non-Craftable Professional Killstreak Kit",
+        "data": {
+          "defindex": "5728",
+          "quality": "6",
+          "priceindex": "0",
+          "craftable": "0",
+          "ks_tier": "3",
+          "name": "Kit",
+          "base_name": "Kit"
+        }
+      },
+      "marketplace": {
+        "sku": null,
+        "title": null
+      }
+    },
+    {
+      "id": "fabricator-professional",
+      "backpack": {
+        "path": "/stats/Unique/Professional%20Killstreak%20Fabricator/Tradable/Craftable/6526-6-205",
+        "title": "Professional Killstreak Rocket Launcher Kit Fabricator",
+        "data": {
+          "defindex": "20003",
+          "quality": "6",
+          "priceindex": "6526-6-205",
+          "craftable": "1",
+          "ks_tier": "3",
+          "name": "Fabricator",
+          "base_name": "Fabricator",
+          "target_item": "Rocket Launcher"
+        }
+      },
+      "marketplace": {
+        "sku": "20003;6;kt-3;td-205;od-6526;oq-6",
+        "title": "Professional Rocket Launcher Kit Fabricator",
+        "wrong": {
+          "20003;6;kt-3;td-205": "title"
+        }
+      }
+    },
+    {
+      "id": "fabricator-specialized",
+      "backpack": {
+        "path": "/stats/Unique/Specialized%20Killstreak%20Fabricator/Tradable/Craftable/6523-6-200",
+        "title": "Specialized Killstreak Scattergun Kit Fabricator",
+        "data": {
+          "defindex": "20002",
+          "quality": "6",
+          "priceindex": "6523-6-200",
+          "craftable": "1",
+          "ks_tier": "2",
+          "name": "Fabricator",
+          "base_name": "Fabricator",
+          "target_item": "Scattergun"
+        }
+      },
+      "marketplace": {
+        "sku": "20002;6;kt-2;td-200;od-6523;oq-6",
+        "title": "Specialized Scattergun Kit Fabricator",
+        "wrong": {
+          "20002;6;kt-2": "title"
+        }
+      }
+    },
+    {
+      "id": "strangifier-cosmetic",
+      "backpack": {
+        "path": "/stats/Unique/Strangifier/Tradable/Craftable/378",
+        "title": "Team Captain Strangifier",
+        "data": {
+          "defindex": "6522",
+          "quality": "6",
+          "priceindex": "378",
+          "craftable": "1",
+          "name": "Strangifier",
+          "base_name": "Strangifier",
+          "target_item": "Team Captain"
+        }
+      },
+      "marketplace": {
+        "sku": "6522;6;td-378",
+        "title": "Team Captain Strangifier",
+        "wrong": {
+          "6522;6": "title"
+        }
+      }
+    },
+    {
+      "id": "strangifier-uncraftable",
+      "backpack": {
+        "path": "/stats/Unique/Strangifier/Tradable/Non-Craftable/378",
+        "title": "Non-Craftable Team Captain Strangifier",
+        "data": {
+          "defindex": "6522",
+          "quality": "6",
+          "priceindex": "378",
+          "craftable": "0",
+          "name": "Strangifier",
+          "base_name": "Strangifier",
+          "target_item": "Team Captain"
+        }
+      },
+      "marketplace": {
+        "sku": "6522;6;uncraftable;td-378",
+        "title": "Uncraftable Team Captain Strangifier"
+      }
+    },
+    {
+      "id": "strangifier-weapon",
+      "backpack": {
+        "path": "/stats/Unique/Strangifier/Tradable/Craftable/594",
+        "title": "Phlogistinator Strangifier",
+        "data": {
+          "defindex": "6522",
+          "quality": "6",
+          "priceindex": "594",
+          "craftable": "1",
+          "name": "Strangifier",
+          "base_name": "Strangifier",
+          "target_item": "Phlogistinator"
+        }
+      },
+      "marketplace": {
+        "sku": "5722;6;td-594",
+        "title": "Phlogistinator Strangifier",
+        "wrong": {
+          "6522;6;td-594": "empty",
+          "5722;6": "title"
+        }
+      }
+    },
+    {
+      "id": "strangifier-pomson",
+      "backpack": {
+        "path": "/stats/Unique/Strangifier/Tradable/Craftable/588",
+        "title": "Pomson 6000 Strangifier",
+        "data": {
+          "defindex": "6522",
+          "quality": "6",
+          "priceindex": "588",
+          "craftable": "1",
+          "name": "Strangifier",
+          "base_name": "Strangifier",
+          "target_item": "Pomson 6000"
+        }
+      },
+      "marketplace": {
+        "sku": "5661;6;td-588",
+        "title": "Pomson 6000 Strangifier",
+        "wrong": {
+          "6522;6;td-588": "empty"
+        }
+      }
+    },
+    {
+      "id": "unusualifier",
+      "backpack": {
+        "path": "/stats/Unusual/Unusualifier/Tradable/Non-Craftable/30673",
+        "title": "Non-Craftable Unusual Taunt: Soldier's Requiem Unusualifier",
+        "data": {
+          "defindex": "9258",
+          "quality": "5",
+          "priceindex": "30673",
+          "craftable": "0",
+          "name": "Unusualifier",
+          "base_name": "Unusualifier",
+          "target_item": "Taunt: Soldier's Requiem"
+        }
+      },
+      "marketplace": {
+        "sku": "9258;5;uncraftable;td-30673",
+        "title": "Taunt: Soldier's Requiem Unusualifier",
+        "wrong": {
+          "9258;5;uncraftable": "title"
+        }
+      }
+    },
+    {
+      "id": "chemistry-series-1",
+      "backpack": {
+        "path": "/stats/Unique/Chemistry%20Set/Tradable/Craftable/6522-6-647",
+        "title": "Strangifier Chemistry Set",
+        "data": {
+          "defindex": "20001",
+          "quality": "6",
+          "priceindex": "6522-6-647",
+          "craftable": "1",
+          "name": "Chemistry Set",
+          "base_name": "Chemistry Set",
+          "target_item": "All-Father"
+        }
+      },
+      "marketplace": {
+        "sku": "20000;6;td-647;od-6522;oq-6",
+        "title": "All-Father Strangifier Chemistry Set",
+        "wrong": {
+          "20001;6;td-647;od-6522;oq-6": "empty",
+          "20001;6": "title"
+        }
+      }
+    },
+    {
+      "id": "chemistry-series-1-rare",
+      "backpack": {
+        "path": "/stats/Unique/Chemistry%20Set/Tradable/Craftable/6522-6-541",
+        "title": "Strangifier Chemistry Set",
+        "data": {
+          "defindex": "20001",
+          "quality": "6",
+          "priceindex": "6522-6-541",
+          "craftable": "1",
+          "name": "Chemistry Set",
+          "base_name": "Chemistry Set",
+          "target_item": "Merc's Pride Scarf"
+        }
+      },
+      "marketplace": {
+        "sku": "20001;6;td-541;od-6522;oq-6",
+        "title": "Merc's Pride Scarf Strangifier Chemistry Set",
+        "wrong": {
+          "20000;6;td-541;od-6522;oq-6": "empty"
+        }
+      }
+    },
+    {
+      "id": "chemistry-series-2",
+      "backpack": {
+        "path": "/stats/Unique/Chemistry%20Set/Tradable/Craftable/6522-6-30132",
+        "title": "Strangifier Chemistry Set",
+        "data": {
+          "defindex": "20001",
+          "quality": "6",
+          "priceindex": "6522-6-30132",
+          "craftable": "1",
+          "name": "Chemistry Set",
+          "base_name": "Chemistry Set",
+          "target_item": "Blood Banker"
+        }
+      },
+      "marketplace": {
+        "sku": "20005;6;td-30132;od-6522;oq-6",
+        "title": "Blood Banker Strangifier Chemistry Set",
+        "wrong": {
+          "20001;6;td-30132;od-6522;oq-6": "empty"
+        }
+      }
+    },
+    {
+      "id": "chemistry-collectors",
+      "backpack": {
+        "path": "/stats/Unique/Chemistry%20Set/Tradable/Craftable/220-14",
+        "title": "Collector's Shortstop Chemistry Set",
+        "data": {
+          "defindex": "20001",
+          "quality": "6",
+          "priceindex": "220-14",
+          "craftable": "1",
+          "name": "Chemistry Set",
+          "base_name": "Chemistry Set"
+        }
+      },
+      "marketplace": {
+        "sku": "20006;6;od-220;oq-14",
+        "title": "Shortstop Chemistry Set",
+        "wrong": {
+          "20001;6;od-220;oq-14": "empty"
+        }
+      }
+    },
+    {
+      "id": "chemistry-collectors-festive",
+      "backpack": {
+        "path": "/stats/Unique/Chemistry%20Set/Tradable/Craftable/659-14",
+        "title": "Collector's Festive Flame Thrower Chemistry Set",
+        "data": {
+          "defindex": "20001",
+          "quality": "6",
+          "priceindex": "659-14",
+          "craftable": "1",
+          "name": "Chemistry Set",
+          "base_name": "Chemistry Set"
+        }
+      },
+      "marketplace": {
+        "sku": "20007;6;od-659;oq-14",
+        "title": "Festive Flame Thrower Chemistry Set"
+      }
+    },
+    {
+      "id": "crate-1",
+      "backpack": {
+        "path": "/stats/Unique/Mann%20Co.%20Supply%20Crate/Tradable/Craftable/1",
+        "title": "Mann Co. Supply Crate #1",
+        "data": {
+          "defindex": "5022",
+          "quality": "6",
+          "priceindex": "1",
+          "craftable": "1",
+          "crate": "1",
+          "name": "Mann Co. Supply Crate",
+          "base_name": "Mann Co. Supply Crate"
+        }
+      },
+      "marketplace": {
+        "sku": "5022;6;c1",
+        "title": "Mann Co. Supply Crate #1",
+        "wrong": {
+          "5022;6": "title"
+        }
+      }
+    },
+    {
+      "id": "crate-71",
+      "backpack": {
+        "path": "/stats/Unique/Mann%20Co.%20Supply%20Crate/Tradable/Craftable/71",
+        "title": "Mann Co. Supply Crate #71",
+        "data": {
+          "defindex": "5022",
+          "quality": "6",
+          "priceindex": "71",
+          "craftable": "1",
+          "crate": "71",
+          "name": "Mann Co. Supply Crate",
+          "base_name": "Mann Co. Supply Crate"
+        }
+      },
+      "marketplace": {
+        "sku": "5041;6;c71",
+        "title": "Mann Co. Supply Crate #71",
+        "wrong": {
+          "5022;6;c71": "empty"
+        }
+      }
+    },
+    {
+      "id": "crate-45",
+      "backpack": {
+        "path": "/stats/Unique/Mann%20Co.%20Supply%20Crate/Tradable/Craftable/45",
+        "title": "Mann Co. Supply Crate #45",
+        "data": {
+          "defindex": "5022",
+          "quality": "6",
+          "priceindex": "45",
+          "craftable": "1",
+          "crate": "45",
+          "name": "Mann Co. Supply Crate",
+          "base_name": "Mann Co. Supply Crate"
+        }
+      },
+      "marketplace": {
+        "sku": "5045;6;c45",
+        "title": "Mann Co. Supply Crate #45",
+        "wrong": {
+          "5022;6;c45": "empty"
+        }
+      }
+    },
+    {
+      "id": "munition-82",
+      "backpack": {
+        "path": "/stats/Unique/Mann%20Co.%20Supply%20Munition/Tradable/Craftable/82",
+        "title": "Mann Co. Supply Munition #82",
+        "data": {
+          "defindex": "5734",
+          "quality": "6",
+          "priceindex": "82",
+          "craftable": "1",
+          "crate": "82",
+          "name": "Mann Co. Supply Munition",
+          "base_name": "Mann Co. Supply Munition"
+        }
+      },
+      "marketplace": {
+        "sku": "5734;6;c82",
+        "title": "Mann Co. Supply Munition #82",
+        "wrong": {
+          "5734;6": "title"
+        }
+      }
+    },
+    {
+      "id": "munition-90",
+      "backpack": {
+        "path": "/stats/Unique/Mann%20Co.%20Supply%20Munition/Tradable/Craftable/90",
+        "title": "Mann Co. Supply Munition #90",
+        "data": {
+          "defindex": "5734",
+          "quality": "6",
+          "priceindex": "90",
+          "craftable": "1",
+          "crate": "90",
+          "name": "Mann Co. Supply Munition",
+          "base_name": "Mann Co. Supply Munition"
+        }
+      },
+      "marketplace": {
+        "sku": "5781;6;c90",
+        "title": "Mann Co. Supply Munition #90",
+        "wrong": {
+          "5734;6;c90": "empty"
+        }
+      }
+    },
+    {
+      "id": "crate-salvaged",
+      "backpack": {
+        "path": "/stats/Unique/Salvaged%20Mann%20Co.%20Supply%20Crate/Tradable/Craftable/30",
+        "title": "Salvaged Mann Co. Supply Crate #30",
+        "data": {
+          "defindex": "5068",
+          "quality": "6",
+          "priceindex": "30",
+          "craftable": "1",
+          "crate": "30",
+          "name": "Salvaged Mann Co. Supply Crate",
+          "base_name": "Salvaged Mann Co. Supply Crate"
+        }
+      },
+      "marketplace": {
+        "sku": "5068;6;c30",
+        "title": "Salvaged Mann Co. Supply Crate #30"
+      }
+    },
+    {
+      "id": "crate-select-reserve",
+      "backpack": {
+        "path": "/stats/Unique/Select%20Reserve%20Mann%20Co.%20Supply%20Crate/Tradable/Craftable/60",
+        "title": "Select Reserve Mann Co. Supply Crate #60",
+        "data": {
+          "defindex": "5660",
+          "quality": "6",
+          "priceindex": "60",
+          "craftable": "1",
+          "crate": "60",
+          "name": "Select Reserve Mann Co. Supply Crate",
+          "base_name": "Select Reserve Mann Co. Supply Crate"
+        }
+      },
+      "marketplace": {
+        "sku": "5660;6;c60",
+        "title": "Select Reserve Mann Co. Supply Crate #60"
+      }
+    },
+    {
+      "id": "stock-rocket-launcher",
+      "backpack": {
+        "path": "/stats/Strange/Rocket%20Launcher/Tradable/Craftable",
+        "title": "Strange Rocket Launcher",
+        "data": {
+          "defindex": "18",
+          "quality": "11",
+          "priceindex": "0",
+          "craftable": "1",
+          "name": "Rocket Launcher",
+          "base_name": "Rocket Launcher"
+        }
+      },
+      "marketplace": {
+        "sku": "205;11",
+        "title": "Strange Rocket Launcher",
+        "wrong": {
+          "18;11": "empty"
+        }
+      }
+    },
+    {
+      "id": "stock-shotgun",
+      "backpack": {
+        "path": "/stats/Strange/Shotgun/Tradable/Craftable",
+        "title": "Strange Shotgun",
+        "data": {
+          "defindex": "10",
+          "quality": "11",
+          "priceindex": "0",
+          "craftable": "1",
+          "name": "Shotgun",
+          "base_name": "Shotgun"
+        }
+      },
+      "marketplace": {
+        "sku": "199;11",
+        "title": "Strange Shotgun",
+        "wrong": {
+          "10;11": "empty"
+        }
+      }
+    },
+    {
+      "id": "stock-pistol",
+      "backpack": {
+        "path": "/stats/Strange/Pistol/Tradable/Craftable",
+        "title": "Strange Pistol",
+        "data": {
+          "defindex": "23",
+          "quality": "11",
+          "priceindex": "0",
+          "craftable": "1",
+          "name": "Pistol",
+          "base_name": "Pistol"
+        }
+      },
+      "marketplace": {
+        "sku": "209;11",
+        "title": "Strange Pistol",
+        "wrong": {
+          "23;11": "empty"
+        }
+      }
+    },
+    {
+      "id": "stock-medi-gun",
+      "backpack": {
+        "path": "/stats/Strange/Medi%20Gun/Tradable/Craftable",
+        "title": "Strange Medi Gun",
+        "data": {
+          "defindex": "29",
+          "quality": "11",
+          "priceindex": "0",
+          "craftable": "1",
+          "name": "Medi Gun",
+          "base_name": "Medi Gun"
+        }
+      },
+      "marketplace": {
+        "sku": "211;11",
+        "title": "Strange Medi Gun",
+        "wrong": {
+          "29;11": "empty"
+        }
+      }
+    },
+    {
+      "id": "stock-invis-watch",
+      "backpack": {
+        "path": "/stats/Strange/Invis%20Watch/Tradable/Craftable",
+        "title": "Strange Invis Watch",
+        "data": {
+          "defindex": "30",
+          "quality": "11",
+          "priceindex": "0",
+          "craftable": "1",
+          "name": "Invis Watch",
+          "base_name": "Invis Watch"
+        }
+      },
+      "marketplace": {
+        "sku": "212;11",
+        "title": "Strange Invis Watch",
+        "wrong": {
+          "30;11": "empty"
+        }
+      }
+    },
+    {
+      "id": "stock-sapper",
+      "backpack": {
+        "path": "/stats/Strange/Sapper/Tradable/Craftable",
+        "title": "Strange Sapper",
+        "data": {
+          "defindex": "735",
+          "quality": "11",
+          "priceindex": "0",
+          "craftable": "1",
+          "name": "Sapper",
+          "base_name": "Sapper"
+        }
+      },
+      "marketplace": {
+        "sku": "736;11",
+        "title": "Strange Sapper",
+        "wrong": {
+          "735;11": "empty"
+        }
+      }
+    },
+    {
+      "id": "stock-construction-pda",
+      "backpack": {
+        "path": "/stats/Strange/Construction%20PDA/Tradable/Craftable",
+        "title": "Strange Construction PDA",
+        "data": {
+          "defindex": "25",
+          "quality": "11",
+          "priceindex": "0",
+          "craftable": "1",
+          "name": "Construction PDA",
+          "base_name": "Construction PDA"
+        }
+      },
+      "marketplace": {
+        "sku": "737;11",
+        "title": "Strange Construction PDA",
+        "wrong": {
+          "25;11": "empty"
+        }
+      }
+    },
+    {
+      "id": "weapon-scattergun",
+      "backpack": {
+        "path": "/stats/Strange/Scattergun/Tradable/Craftable",
+        "title": "Strange Scattergun",
+        "data": {
+          "defindex": "200",
+          "quality": "11",
+          "priceindex": "0",
+          "craftable": "1",
+          "name": "Scattergun",
+          "base_name": "Scattergun"
+        }
+      },
+      "marketplace": {
+        "sku": "200;11",
+        "title": "Strange Scattergun",
+        "wrong": {
+          "13;11": "empty"
+        }
+      }
+    },
+    {
+      "id": "weapon-knife",
+      "backpack": {
+        "path": "/stats/Strange/Knife/Tradable/Craftable",
+        "title": "Strange Knife",
+        "data": {
+          "defindex": "194",
+          "quality": "11",
+          "priceindex": "0",
+          "craftable": "1",
+          "name": "Knife",
+          "base_name": "Knife"
+        }
+      },
+      "marketplace": {
+        "sku": "194;11",
+        "title": "Strange Knife"
+      }
+    },
+    {
+      "id": "weapon-australium",
+      "backpack": {
+        "path": "/stats/Strange/Professional%20Killstreak%20Australium%20Rocket%20Launcher/Tradable/Craftable",
+        "title": "Strange Professional Killstreak Australium Rocket Launcher",
+        "data": {
+          "defindex": "18",
+          "quality": "11",
+          "priceindex": "0",
+          "craftable": "1",
+          "ks_tier": "3",
+          "australium": "1",
+          "name": "Rocket Launcher",
+          "base_name": "Rocket Launcher"
+        }
+      },
+      "marketplace": {
+        "sku": "205;11;australium;kt-3",
+        "title": "Professional Australium Rocket Launcher",
+        "wrong": {
+          "18;11;australium;kt-3": "empty"
+        }
+      }
+    },
+    {
+      "id": "weapon-festivized-killstreak",
+      "backpack": {
+        "path": "/stats/Strange/Festivized%20Professional%20Killstreak%20Scattergun/Tradable/Craftable",
+        "title": "Strange Festivized Professional Killstreak Scattergun",
+        "data": {
+          "defindex": "200",
+          "quality": "11",
+          "priceindex": "0",
+          "craftable": "1",
+          "ks_tier": "3",
+          "festivized": "1",
+          "name": "Scattergun",
+          "base_name": "Scattergun"
+        }
+      },
+      "marketplace": {
+        "sku": "200;11;kt-3;festive",
+        "title": "Professional Strange Festivized Scattergun"
+      }
+    },
+    {
+      "id": "weapon-festivized",
+      "backpack": {
+        "path": "/stats/Unique/Festivized%20Scattergun/Tradable/Craftable",
+        "title": "Festivized Scattergun",
+        "data": {
+          "defindex": "200",
+          "quality": "6",
+          "priceindex": "0",
+          "craftable": "1",
+          "festivized": "1",
+          "name": "Scattergun",
+          "base_name": "Scattergun"
+        }
+      },
+      "marketplace": {
+        "sku": "200;6;festive",
+        "title": "Festivized Scattergun"
+      }
+    },
+    {
+      "id": "weapon-golden-frying-pan",
+      "backpack": {
+        "path": "/stats/Strange/Golden%20Frying%20Pan/Tradable/Craftable",
+        "title": "Strange Golden Frying Pan",
+        "data": {
+          "defindex": "1071",
+          "quality": "11",
+          "priceindex": "0",
+          "craftable": "1",
+          "name": "Golden Frying Pan",
+          "base_name": "Golden Frying Pan"
+        }
+      },
+      "marketplace": {
+        "sku": "1071;11",
+        "title": "Strange Golden Frying Pan"
+      }
+    },
+    {
+      "id": "weapon-collectors",
+      "backpack": {
+        "path": "/stats/Collector's/Rocket%20Launcher/Tradable/Craftable",
+        "title": "Collector's Rocket Launcher",
+        "data": {
+          "defindex": "18",
+          "quality": "14",
+          "priceindex": "0",
+          "craftable": "1",
+          "name": "Rocket Launcher",
+          "base_name": "Rocket Launcher"
+        }
+      },
+      "marketplace": {
+        "sku": "205;14",
+        "title": "Collector's Rocket Launcher"
+      }
+    },
+    {
+      "id": "promo-genuine-weapon",
+      "backpack": {
+        "path": "/stats/Genuine/Red-Tape%20Recorder/Tradable/Craftable",
+        "title": "Genuine Red-Tape Recorder",
+        "data": {
+          "defindex": "810",
+          "quality": "1",
+          "priceindex": "0",
+          "craftable": "1",
+          "name": "Red-Tape Recorder",
+          "base_name": "Red-Tape Recorder"
+        }
+      },
+      "marketplace": {
+        "sku": "831;1",
+        "title": "Genuine Red-Tape Recorder",
+        "wrong": {
+          "810;1": "empty"
+        }
+      }
+    },
+    {
+      "id": "promo-genuine-cosmetic",
+      "backpack": {
+        "path": "/stats/Genuine/Arkham%20Cowl/Tradable/Craftable",
+        "title": "Genuine Arkham Cowl",
+        "data": {
+          "defindex": "30720",
+          "quality": "1",
+          "priceindex": "0",
+          "craftable": "1",
+          "name": "Arkham Cowl",
+          "base_name": "Arkham Cowl"
+        }
+      },
+      "marketplace": {
+        "sku": "30740;1",
+        "title": "Genuine Arkham Cowl",
+        "wrong": {
+          "30720;1": "empty"
+        }
+      }
+    },
+    {
+      "id": "promo-normal-weapon",
+      "backpack": {
+        "path": "/stats/Unique/Red-Tape%20Recorder/Tradable/Craftable",
+        "title": "The Red-Tape Recorder",
+        "data": {
+          "defindex": "810",
+          "quality": "6",
+          "priceindex": "0",
+          "craftable": "1",
+          "name": "Red-Tape Recorder",
+          "base_name": "Red-Tape Recorder"
+        }
+      },
+      "marketplace": {
+        "sku": "810;6",
+        "title": "Red-Tape Recorder",
+        "wrong": {
+          "831;6": "empty"
+        }
+      }
+    },
+    {
+      "id": "promo-strange-weapon",
+      "backpack": {
+        "path": "/stats/Strange/Flying%20Guillotine/Tradable/Craftable",
+        "title": "Strange Flying Guillotine",
+        "data": {
+          "defindex": "833",
+          "quality": "11",
+          "priceindex": "0",
+          "craftable": "1",
+          "name": "Flying Guillotine",
+          "base_name": "Flying Guillotine"
+        }
+      },
+      "marketplace": {
+        "sku": "812;11",
+        "title": "Strange Flying Guillotine",
+        "wrong": {
+          "833;11": "empty"
+        }
+      }
+    },
+    {
+      "id": "vintage-lugermorph",
+      "backpack": {
+        "path": "/stats/Vintage/Lugermorph/Tradable/Craftable",
+        "title": "Vintage Lugermorph",
+        "data": {
+          "defindex": "294",
+          "quality": "3",
+          "priceindex": "0",
+          "craftable": "1",
+          "name": "Lugermorph",
+          "base_name": "Lugermorph"
+        }
+      },
+      "marketplace": {
+        "sku": "160;3",
+        "title": "Vintage Lugermorph",
+        "wrong": {
+          "294;3": "empty"
+        }
+      }
+    },
+    {
+      "id": "name-tag",
+      "backpack": {
+        "path": "/stats/Unique/Name%20Tag/Tradable/Craftable",
+        "title": "Name Tag",
+        "data": {
+          "defindex": "2093",
+          "quality": "6",
+          "priceindex": "0",
+          "craftable": "1",
+          "name": "Name Tag",
+          "base_name": "Name Tag"
+        }
+      },
+      "marketplace": {
+        "sku": "5020;6",
+        "title": "Name Tag",
+        "wrong": {
+          "2093;6": "empty"
+        }
+      }
+    },
+    {
+      "id": "pyrovision-goggles",
+      "backpack": {
+        "path": "/stats/Unique/Pyrovision%20Goggles/Tradable/Craftable",
+        "title": "Pyrovision Goggles",
+        "data": {
+          "defindex": "743",
+          "quality": "6",
+          "priceindex": "0",
+          "craftable": "1",
+          "name": "Pyrovision Goggles",
+          "base_name": "Pyrovision Goggles"
+        }
+      },
+      "marketplace": {
+        "sku": "744;6",
+        "title": "Pyrovision Goggles",
+        "wrong": {
+          "743;6": "empty"
+        }
+      }
+    },
+    {
+      "id": "skin",
+      "backpack": {
+        "path": "/stats/Decorated%20Weapon/Red%20Rock%20Roscoe%20%7C%20Pistol%20(Field-Tested)/Tradable/Craftable",
+        "title": "Red Rock Roscoe Pistol (Field-Tested)",
+        "data": {
+          "defindex": "23",
+          "quality": "15",
+          "priceindex": "0",
+          "craftable": "1",
+          "name": "Red Rock Roscoe | Pistol (Field-Tested)",
+          "base_name": "Pistol",
+          "paint_kit": "Red Rock Roscoe",
+          "wear_tier": "Field-Tested"
+        }
+      },
+      "marketplace": {
+        "sku": "15013;15;w3;pk0",
+        "title": "Red Rock Roscoe Pistol (Field-Tested)",
+        "wrong": {
+          "23;15;w3;pk0": "empty",
+          "209;15;w3;pk0": "empty"
+        }
+      }
+    },
+    {
+      "id": "skin-strange",
+      "backpack": {
+        "path": "/stats/Strange/Red%20Rock%20Roscoe%20%7C%20Pistol%20(Field-Tested)/Tradable/Craftable",
+        "title": "Strange Red Rock Roscoe Pistol (Field-Tested)",
+        "data": {
+          "defindex": "23",
+          "quality": "11",
+          "priceindex": "0",
+          "craftable": "1",
+          "name": "Red Rock Roscoe | Pistol (Field-Tested)",
+          "base_name": "Pistol",
+          "paint_kit": "Red Rock Roscoe",
+          "wear_tier": "Field-Tested"
+        }
+      },
+      "marketplace": {
+        "sku": "15013;11;w3;pk0",
+        "title": "Strange Red Rock Roscoe Pistol (Field-Tested)"
+      }
+    },
+    {
+      "id": "skin-strange-killstreak",
+      "backpack": {
+        "path": "/stats/Strange/Professional%20Killstreak%20Red%20Rock%20Roscoe%20%7C%20Pistol%20(Field-Tested)/Tradable/Craftable",
+        "title": "Strange Professional Killstreak Red Rock Roscoe Pistol (Field-Tested)",
+        "data": {
+          "defindex": "23",
+          "quality": "11",
+          "priceindex": "0",
+          "craftable": "1",
+          "ks_tier": "3",
+          "name": "Red Rock Roscoe | Pistol (Field-Tested)",
+          "base_name": "Pistol",
+          "paint_kit": "Red Rock Roscoe",
+          "wear_tier": "Field-Tested"
+        }
+      },
+      "marketplace": {
+        "sku": "15013;11;w3;pk0;kt-3",
+        "title": "Professional Strange Red Rock Roscoe Pistol (Field-Tested)"
+      }
+    },
+    {
+      "id": "skin-unusual",
+      "backpack": {
+        "path": "/stats/Unusual/Red%20Rock%20Roscoe%20%7C%20Pistol%20(Field-Tested)/Tradable/Craftable/701",
+        "title": "Hot Red Rock Roscoe Pistol (Field-Tested)",
+        "data": {
+          "defindex": "23",
+          "quality": "5",
+          "effect_id": "701",
+          "priceindex": "701",
+          "craftable": "1",
+          "name": "Red Rock Roscoe | Pistol (Field-Tested)",
+          "base_name": "Pistol",
+          "paint_kit": "Red Rock Roscoe",
+          "wear_tier": "Field-Tested"
+        }
+      },
+      "marketplace": {
+        "sku": "15013;5;u701;w3;pk0",
+        "title": "★Hot Red Rock Roscoe Pistol (Field-Tested)"
+      }
+    },
+    {
+      "id": "skin-from-war-paint",
+      "backpack": {
+        "path": "/stats/Decorated%20Weapon/Quack%20Canvassed%20%7C%20Rocket%20Launcher%20(Field-Tested)/Tradable/Craftable",
+        "title": "Quack Canvassed Rocket Launcher (Field-Tested)",
+        "data": {
+          "defindex": "18",
+          "quality": "15",
+          "priceindex": "0",
+          "craftable": "1",
+          "name": "Quack Canvassed | Rocket Launcher (Field-Tested)",
+          "base_name": "Rocket Launcher",
+          "paint_kit": "Quack Canvassed",
+          "wear_tier": "Field-Tested"
+        }
+      },
+      "marketplace": {
+        "sku": "205;15;w3;pk201",
+        "title": "Quack Canvassed Rocket Launcher (Field-Tested)"
+      }
+    },
+    {
+      "id": "war-paint",
+      "backpack": {
+        "path": "/stats/Decorated%20Weapon/Wrapped%20Reviver%20Mk.II%20%7C%20War%20Paint%20(Field-Tested)/Tradable/Craftable",
+        "title": "Wrapped Reviver Mk.II War Paint (Field-Tested)",
+        "data": {
+          "defindex": "9536",
+          "quality": "15",
+          "priceindex": "0",
+          "craftable": "1",
+          "name": "Wrapped Reviver Mk.II | War Paint (Field-Tested)",
+          "base_name": "War Paint",
+          "paint_kit": "Wrapped Reviver Mk.II",
+          "wear_tier": "Field-Tested"
+        }
+      },
+      "marketplace": {
+        "sku": "16102;15;w3;pk102",
+        "title": "Wrapped Reviver Mk.II War Paint (Field-Tested)",
+        "wrong": {
+          "9536;15;w3;pk102": "title",
+          "17102;15;w3;pk102": "title"
+        }
+      }
+    },
+    {
+      "id": "war-paint-17000",
+      "backpack": {
+        "path": "/stats/Decorated%20Weapon/Bloom%20Buffed%20%7C%20War%20Paint%20(Field-Tested)/Tradable/Craftable",
+        "title": "Bloom Buffed War Paint (Field-Tested)",
+        "data": {
+          "defindex": "9536",
+          "quality": "15",
+          "priceindex": "0",
+          "craftable": "1",
+          "name": "Bloom Buffed | War Paint (Field-Tested)",
+          "base_name": "War Paint",
+          "paint_kit": "Bloom Buffed",
+          "wear_tier": "Field-Tested"
+        }
+      },
+      "marketplace": {
+        "sku": "17200;15;w3;pk200",
+        "title": "Bloom Buffed War Paint (Field-Tested)",
+        "wrong": {
+          "16200;15;w3;pk200": "title"
+        }
+      }
+    },
+    {
+      "id": "war-paint-strange",
+      "backpack": {
+        "path": "/stats/Strange/Wrapped%20Reviver%20Mk.II%20%7C%20War%20Paint%20(Field-Tested)/Tradable/Craftable",
+        "title": "Strange Wrapped Reviver Mk.II War Paint (Field-Tested)",
+        "data": {
+          "defindex": "9536",
+          "quality": "11",
+          "priceindex": "0",
+          "craftable": "1",
+          "name": "Wrapped Reviver Mk.II | War Paint (Field-Tested)",
+          "base_name": "War Paint",
+          "paint_kit": "Wrapped Reviver Mk.II",
+          "wear_tier": "Field-Tested"
+        }
+      },
+      "marketplace": {
+        "sku": "16102;11;w3;pk102",
+        "title": "Strange Wrapped Reviver Mk.II War Paint (Field-Tested)"
+      }
+    },
+    {
+      "id": "unusual",
+      "backpack": {
+        "path": "/stats/Unusual/Team%20Captain/Tradable/Craftable/13",
+        "title": "Burning Flames Team Captain",
+        "data": {
+          "defindex": "378",
+          "quality": "5",
+          "effect_id": "13",
+          "priceindex": "13",
+          "craftable": "1",
+          "name": "Team Captain",
+          "base_name": "Team Captain"
+        }
+      },
+      "marketplace": {
+        "sku": "378;5;u13",
+        "title": "Burning Flames Team Captain",
+        "wrong": {
+          "378;5": "title"
+        }
+      }
+    },
+    {
+      "id": "unusual-strange",
+      "backpack": {
+        "path": "/stats/Strange%20Unusual/Team%20Captain/Tradable/Craftable/13",
+        "title": "Strange Burning Flames Team Captain",
+        "data": {
+          "defindex": "378",
+          "quality": "5",
+          "quality_elevated": "11",
+          "effect_id": "13",
+          "priceindex": "13",
+          "craftable": "1",
+          "name": "Team Captain",
+          "base_name": "Team Captain"
+        }
+      },
+      "marketplace": {
+        "sku": "378;5;u13;strange",
+        "title": "Strange Burning Flames Team Captain"
+      }
+    },
+    {
+      "id": "unusual-taunt",
+      "backpack": {
+        "path": "/stats/Unusual/Taunt%3A%20Soldier's%20Requiem/Tradable/Craftable/3015",
+        "title": "Infernal Flames Taunt: Soldier's Requiem",
+        "data": {
+          "defindex": "30673",
+          "quality": "5",
+          "effect_id": "3015",
+          "priceindex": "3015",
+          "craftable": "1",
+          "name": "Taunt: Soldier's Requiem",
+          "base_name": "Taunt: Soldier's Requiem"
+        }
+      },
+      "marketplace": {
+        "sku": "30673;5;u3015",
+        "title": "Infernal Flames Taunt: Soldier's Requiem"
+      }
+    },
+    {
+      "id": "vintage",
+      "backpack": {
+        "path": "/stats/Vintage/Tyrant's%20Helm/Tradable/Craftable",
+        "title": "Vintage Tyrant's Helm",
+        "data": {
+          "defindex": "99",
+          "quality": "3",
+          "priceindex": "0",
+          "craftable": "1",
+          "name": "Tyrant's Helm",
+          "base_name": "Tyrant's Helm"
+        }
+      },
+      "marketplace": {
+        "sku": "99;3",
+        "title": "Vintage Tyrant's Helm"
+      }
+    },
+    {
+      "id": "genuine-strange",
+      "backpack": {
+        "path": "/stats/Strange%20Genuine/Dread%20Knot/Tradable/Craftable",
+        "title": "Strange Genuine Dread Knot",
+        "data": {
+          "defindex": "358",
+          "quality": "1",
+          "quality_elevated": "11",
+          "priceindex": "0",
+          "craftable": "1",
+          "name": "Dread Knot",
+          "base_name": "Dread Knot"
+        }
+      },
+      "marketplace": {
+        "sku": "358;1;strange",
+        "title": "Genuine Strange Dread Knot"
+      }
+    },
+    {
+      "id": "haunted",
+      "backpack": {
+        "path": "/stats/Haunted/Haunted%20Hat/Tradable/Craftable",
+        "title": "Haunted Haunted Hat",
+        "data": {
+          "defindex": "30300",
+          "quality": "13",
+          "priceindex": "0",
+          "craftable": "1",
+          "name": "Haunted Hat",
+          "base_name": "Haunted Hat"
+        }
+      },
+      "marketplace": {
+        "sku": "30300;13",
+        "title": "Haunted Haunted Hat"
+      }
+    },
+    {
+      "id": "self-made",
+      "backpack": {
+        "path": "/stats/Self-Made/Team%20Captain/Tradable/Craftable",
+        "title": "Self-Made Team Captain",
+        "data": {
+          "defindex": "378",
+          "quality": "9",
+          "priceindex": "0",
+          "craftable": "1",
+          "name": "Team Captain",
+          "base_name": "Team Captain"
+        }
+      },
+      "marketplace": {
+        "sku": "378;9",
+        "title": "Self-Made Team Captain"
+      }
+    },
+    {
+      "id": "uncraftable-hat",
+      "backpack": {
+        "path": "/stats/Unique/Team%20Captain/Tradable/Non-Craftable",
+        "title": "Non-Craftable Team Captain",
+        "data": {
+          "defindex": "378",
+          "quality": "6",
+          "priceindex": "0",
+          "craftable": "0",
+          "name": "Team Captain",
+          "base_name": "Team Captain"
+        }
+      },
+      "marketplace": {
+        "sku": "378;6;uncraftable",
+        "title": "Uncraftable Team Captain"
+      }
+    },
+    {
+      "id": "key",
+      "backpack": {
+        "path": "/stats/Unique/Mann%20Co.%20Supply%20Crate%20Key/Tradable/Craftable",
+        "title": "Mann Co. Supply Crate Key",
+        "data": {
+          "defindex": "5021",
+          "quality": "6",
+          "priceindex": "0",
+          "craftable": "1",
+          "name": "Mann Co. Supply Crate Key",
+          "base_name": "Mann Co. Supply Crate Key"
+        }
+      },
+      "marketplace": {
+        "sku": "5021;6",
+        "title": "Mann Co. Supply Crate Key"
+      }
+    },
+    {
+      "id": "ticket",
+      "backpack": {
+        "path": "/stats/Unique/Tour%20of%20Duty%20Ticket/Tradable/Non-Craftable",
+        "title": "Non-Craftable Tour of Duty Ticket",
+        "data": {
+          "defindex": "725",
+          "quality": "6",
+          "priceindex": "0",
+          "craftable": "0",
+          "name": "Tour of Duty Ticket",
+          "base_name": "Tour of Duty Ticket"
+        }
+      },
+      "marketplace": {
+        "sku": "725;6;uncraftable",
+        "title": "Uncraftable Tour of Duty Ticket"
+      }
+    },
+    {
+      "id": "paint-can",
+      "backpack": {
+        "path": "/stats/Unique/An%20Extraordinary%20Abundance%20of%20Tinge/Tradable/Craftable",
+        "title": "An Extraordinary Abundance of Tinge",
+        "data": {
+          "defindex": "5039",
+          "quality": "6",
+          "priceindex": "0",
+          "craftable": "1",
+          "name": "An Extraordinary Abundance of Tinge",
+          "base_name": "An Extraordinary Abundance of Tinge"
+        }
+      },
+      "marketplace": {
+        "sku": "5039;6",
+        "title": "Paint: An Extraordinary Abundance of Tinge"
+      }
+    },
+    {
+      "id": "strange-part",
+      "backpack": {
+        "path": "/stats/Unique/Strange%20Part%3A%20Killstreaks%20Ended/Tradable/Craftable",
+        "title": "Strange Part: Killstreaks Ended",
+        "data": {
+          "defindex": "6054",
+          "quality": "6",
+          "priceindex": "0",
+          "craftable": "1",
+          "name": "Strange Part: Killstreaks Ended",
+          "base_name": "Strange Part: Killstreaks Ended"
+        }
+      },
+      "marketplace": {
+        "sku": "6054;6",
+        "title": "Strange Part: Killstreaks Ended"
+      }
+    }
+  ]
+}
