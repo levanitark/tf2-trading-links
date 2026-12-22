@@ -3,16 +3,18 @@
 //   npm run verify                      writes out/verify-marketplace.js
 //   npm run verify -- --sweep           same, for every skin, war paint and crate in the map
 //   npm run verify -- --stn             writes out/verify-stn.js
+//   npm run verify -- --mannco          writes out/verify-mannco.js
 //   npm run verify -- report.json       saves the result to status/ and lists what changed
 //
 // The sites turn away scripts, so the check runs in a normal browser tab: open the site, paste the
 // generated file into the DevTools console, then save the report it prints. It makes 4 requests at
-// a time on Marketplace.tf, and one at a time with a pause on STN.tf.
+// a time on Marketplace.tf, and one at a time with a pause on STN.tf and Mannco.store.
 
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from "fs";
 import * as marketplace from "../lib/marketplace.js";
 import * as stn from "../lib/stn.js";
-import { loadCases, loadStnCases, sweepCases } from "../lib/cases.js";
+import * as mannco from "../lib/mannco.js";
+import { loadCases, loadStnCases, loadManncoCases, sweepCases } from "../lib/cases.js";
 
 const root = new URL("../", import.meta.url);
 
@@ -32,6 +34,15 @@ const SITES = {
         pause: 800,
         pagesOf: c => [c.key, ...c.wrong].filter(name => name !== null),
         pageUrl: name => "https://stntrading.eu/item/tf2/" + name.split(" ").map(encodeURIComponent).join("+"),
+    },
+    mannco: {
+        parsePage: mannco.parsePage,
+        evaluate: mannco.evaluate,
+        home: "https://mannco.store",
+        workers: 1,
+        pause: 700,
+        pagesOf: c => [c.key, ...c.wrong].filter(slug => slug !== null),
+        pageUrl: slug => "https://mannco.store/item/440-" + slug,
     },
 };
 
@@ -103,10 +114,10 @@ if (import.meta.main) {
     if (file) {
         save(file);
     } else {
-        const site = args.includes("--stn") ? "stn" : "marketplace";
-        if (site === "stn" && args.includes("--sweep")) throw new Error("--sweep is for Marketplace.tf only");
+        const site = args.includes("--stn") ? "stn" : args.includes("--mannco") ? "mannco" : "marketplace";
+        if (site !== "marketplace" && args.includes("--sweep")) throw new Error("--sweep is for Marketplace.tf only");
         const kind = args.includes("--sweep") ? "sweep" : "cases";
-        const cases = site === "stn" ? loadStnCases() : kind === "sweep" ? sweepCases() : loadCases();
+        const cases = site === "stn" ? loadStnCases() : site === "mannco" ? loadManncoCases() : kind === "sweep" ? sweepCases() : loadCases();
         mkdirSync(new URL("out/", root), { recursive: true });
         writeFileSync(new URL(`out/verify-${site}.js`, root), browserScript(cases, kind, site));
         console.log(`Wrote out/verify-${site}.js (${cases.length} items).`);

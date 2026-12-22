@@ -3,7 +3,8 @@ import assert from "node:assert/strict";
 import { readFileSync } from "fs";
 import { parsePage, evaluate } from "../lib/marketplace.js";
 import * as stn from "../lib/stn.js";
-import { loadCases, loadStnCases, sweepCases } from "../lib/cases.js";
+import * as mannco from "../lib/mannco.js";
+import { loadCases, loadStnCases, loadManncoCases, sweepCases } from "../lib/cases.js";
 import { browserScript, changes } from "../tools/verify.mjs";
 
 const read = file => JSON.parse(readFileSync(new URL(`../data/${file}`, import.meta.url), "utf8"));
@@ -73,6 +74,46 @@ test("STN: the browser script runs on its own", async () => {
     delete globalThis.tradingLinksReport;
 });
 
+test("Mannco.store: both slug styles, The, and the exceptions", () => {
+    const slugs = read("mannco-slugs.json");
+    for (const [name, slug] of [
+        ["Vintage Tyrant's Helm", "vintage-tyrants-helm"], // old style
+        ["Collector's Shortstop Chemistry Set", "collector-s-shortstop-chemistry-set"], // new style
+        ["Somebody's Brand-New Hat Mk.II", "somebody-s-brand-new-hat-mk-ii"], // not in the list
+        ["The Somebody's Brand-New Hat", "the-somebody-s-brand-new-hat"],
+        ["Team Captain", "the-team-captain"],
+        ["Uncraftable Team Captain", "uncraftable-the-team-captain"],
+        ["The Medi Gun", "medi-gun"],
+        ["Strange Haunted Ghosts Übersaw (Field-Tested)", "strange-haunted-ghosts-ubersaw-field-tested"],
+        ["Unleash the Beast Cosmetic Case", "unleash-the-beast-cosmetic-case-1"],
+        ["Summer 2026 War Paint Case", "cool-summer-2026-war-paint-case"],
+    ]) assert.equal(mannco.manncoSlug(name, slugs), slug, name);
+});
+
+test("Mannco.store: a filter knows everything that was put in", () => {
+    const keys = Array.from({ length: 2000 }, (_, i) => `item-${i}`);
+    const filter = mannco.makeFilter(keys, 10, 7);
+    assert.ok(keys.every(key => mannco.inFilter(filter, key)));
+    const others = keys.filter(key => mannco.inFilter(filter, "other-" + key)).length;
+    assert.ok(others < 60, `${others} of 2000 others`);
+});
+
+test("Mannco.store: reads pages, and unreadable ones are never a pass", () => {
+    assert.deepEqual(mannco.parsePage(200, '<h1 class="page-heading__title"><!--[--><!--]-->★ Hot Unusual Tyrant&#x27;s Bat <!--]--></h1>'), { status: 200, title: "Hot Unusual Tyrant's Bat", found: true });
+    assert.deepEqual(mannco.parsePage(200, '<title>Other</title><h1 class="page-heading__title">Bat</h1>'), { status: 200, title: "Bat", found: true });
+    assert.equal(mannco.parsePage(404, "").found, false);
+    assert.equal(mannco.parsePage(403, "<title>Just a moment...</title>").found, null);
+    assert.equal(mannco.parsePage(200, "<title>Just a moment...</title>").found, null);
+    const found = title => ({ status: 200, title, found: true }), missing = { status: 404, title: null, found: false };
+    const result = (key, pages, wrong) => mannco.evaluate([{ id: "x", key, title: "Bat", wrong }], pages)[0].result;
+    assert.equal(result("bat", { bat: found("Bat") }), "ok");
+    assert.equal(result("bat", { bat: found("Ball") }), "fail");
+    assert.equal(result("bat", { bat: missing }), "no-stock");
+    assert.equal(result("bat", {}), "not-checked");
+    assert.equal(result(null, { ball: found("Ball") }, ["ball"]), "fail");
+    assert.equal(result(null, { ball: missing }, ["ball"]), "ok");
+});
+
 test("lists what changed between two runs", () => {
     const ok = { problems: [], noStock: [] };
     const failed = { problems: [{ id: "x", result: "fail", notes: [] }], noStock: ["y"] };
@@ -88,6 +129,8 @@ test("cases are complete and unique", () => {
         assert.ok(c.backpack.path.startsWith("/stats/") && c.backpack.data.defindex && c.backpack.title, c.id);
         assert.ok(c.stn.name === null || c.stn.name, c.id);
         assert.ok(!c.stn.wrong?.includes(c.stn.name), c.id);
+        assert.ok(c.mannco.slug === null || (/^[a-z0-9]+(-[a-z0-9]+)*$/.test(c.mannco.slug) && c.mannco.title), c.id);
+        assert.ok(!c.mannco.wrong?.includes(c.mannco.slug), c.id);
         if (!c.marketplace || c.marketplace.sku === null) continue;
         assert.match(c.marketplace.sku, /^\d+;\d+(;[a-z]+-?\d*)*$/, c.id);
         assert.ok(c.marketplace.title, c.id);
@@ -98,6 +141,7 @@ test("cases are complete and unique", () => {
     }
     assert.equal(loadCases().length, cases.filter(c => c.marketplace).length - 1); // the kit without a target has no page
     assert.ok(loadStnCases().length > 50);
+    assert.ok(loadManncoCases().length > 50);
 });
 
 test("the map is consistent", () => {

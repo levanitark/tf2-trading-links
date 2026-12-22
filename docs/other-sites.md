@@ -20,7 +20,6 @@ Fabricator was found under any code tried.
 
 | Site | Format in use | Notes |
 |---|---|---|
-| Mannco.store | `https://mannco.store/item/440-<name-in-lowercase-with-dashes>` | Unusuals as `<effect>-unusual-<name>`, Non-Craftable as `uncraftable-…`. Turns away scripts |
 | Steam Market | `https://steamcommunity.com/market/listings/440/<market name>` | |
 | Gladiator.tf | `https://gladiator.tf/sales?item=<backpack.tf name>` | Needs a login. Its robots.txt asks scripts to stay off `/sales` |
 | next.backpack.tf | `https://next.backpack.tf/classifieds/snapshots/<backpack.tf name>` | |

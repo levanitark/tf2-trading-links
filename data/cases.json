@@ -29,6 +29,13 @@
         "wrong": [
           "Non-Craftable Professional Killstreak Your Eternal Reward Kit"
         ]
+      },
+      "mannco": {
+        "slug": "uncraftable-professional-killstreak-your-eternal-reward-kit",
+        "title": "Professional Killstreak Your Eternal Reward Kit",
+        "wrong": [
+          "professional-killstreak-your-eternal-reward-kit"
+        ]
       }
     },
     {
@@ -56,6 +63,10 @@
       },
       "stn": {
         "name": "Specialized Killstreak Rocket Launcher Kit"
+      },
+      "mannco": {
+        "slug": "uncraftable-specialized-killstreak-rocket-launcher-kit",
+        "title": "Specialized Killstreak Rocket Launcher Kit"
       }
     },
     {
@@ -86,6 +97,10 @@
         "wrong": [
           "Basic Killstreak Rocket Launcher Kit"
         ]
+      },
+      "mannco": {
+        "slug": "uncraftable-killstreak-rocket-launcher-kit",
+        "title": "Killstreak Rocket Launcher Kit"
       }
     },
     {
@@ -110,6 +125,10 @@
       },
       "stn": {
         "name": "Killstreak Axtinguisher Kit"
+      },
+      "mannco": {
+        "slug": "uncraftable-killstreak-axtinguisher-kit",
+        "title": "Killstreak Axtinguisher Kit"
       }
     },
     {
@@ -133,6 +152,9 @@
       },
       "stn": {
         "name": null
+      },
+      "mannco": {
+        "slug": null
       }
     },
     {
@@ -160,6 +182,10 @@
       },
       "stn": {
         "name": "Professional Killstreak Rocket Launcher Kit Fabricator"
+      },
+      "mannco": {
+        "slug": "professional-killstreak-rocket-launcher-kit-fabricator",
+        "title": "Professional Killstreak Rocket Launcher Kit Fabricator"
       }
     },
     {
@@ -187,6 +213,10 @@
       },
       "stn": {
         "name": "Specialized Killstreak Scattergun Kit Fabricator"
+      },
+      "mannco": {
+        "slug": "specialized-killstreak-scattergun-kit-fabricator",
+        "title": "Specialized Killstreak Scattergun Kit Fabricator"
       }
     },
     {
@@ -213,6 +243,10 @@
       },
       "stn": {
         "name": "Team Captain Strangifier"
+      },
+      "mannco": {
+        "slug": "team-captain-strangifier",
+        "title": "Team Captain Strangifier"
       }
     },
     {
@@ -239,6 +273,12 @@
         "wrong": [
           "Non-Craftable Team Captain Strangifier",
           "Non-Craftable Air Strike Strangifier"
+        ]
+      },
+      "mannco": {
+        "slug": null,
+        "wrong": [
+          "uncraftable-team-captain-strangifier"
         ]
       }
     },
@@ -267,6 +307,10 @@
       },
       "stn": {
         "name": "Phlogistinator Strangifier"
+      },
+      "mannco": {
+        "slug": "phlogistinator-strangifier",
+        "title": "Phlogistinator Strangifier"
       }
     },
     {
@@ -293,6 +337,10 @@
       },
       "stn": {
         "name": "Pomson 6000 Strangifier"
+      },
+      "mannco": {
+        "slug": "pomson-6000-strangifier",
+        "title": "Pomson 6000 Strangifier"
       }
     },
     {
@@ -321,6 +369,13 @@
         "name": "Unusual Taunt: Soldier's Requiem Unusualifier",
         "wrong": [
           "Non-Craftable Unusual Taunt: Soldier's Requiem Unusualifier"
+        ]
+      },
+      "mannco": {
+        "slug": "uncraftable-unusual-taunt-soldiers-requiem-unusualifier",
+        "title": "Unusual Taunt: Soldier's Requiem Unusualifier",
+        "wrong": [
+          "unusual-taunt-soldiers-requiem-unusualifier"
         ]
       }
     },
@@ -353,6 +408,10 @@
           "Strangifier Chemistry Set",
           "All-Father Strangifier Chemistry Set"
         ]
+      },
+      "mannco": {
+        "slug": "all-father-strangifier-chemistry-set-series-1",
+        "title": "All-Father Strangifier Chemistry Set Series #1"
       }
     },
     {
@@ -379,6 +438,10 @@
       },
       "stn": {
         "name": "Merc's Pride Scarf Strangifier Chemistry Set"
+      },
+      "mannco": {
+        "slug": "mercs-pride-scarf-strangifier-chemistry-set",
+        "title": "Merc's Pride Scarf Strangifier Chemistry Set"
       }
     },
     {
@@ -405,6 +468,10 @@
       },
       "stn": {
         "name": "Blood Banker Strangifier Chemistry Set Series #2"
+      },
+      "mannco": {
+        "slug": "blood-banker-strangifier-chemistry-set-series-2",
+        "title": "Blood Banker Strangifier Chemistry Set Series #2"
       }
     },
     {
@@ -433,6 +500,10 @@
         "wrong": [
           "Collector's Shortstop Chemistry Set"
         ]
+      },
+      "mannco": {
+        "slug": "collector-s-shortstop-chemistry-set",
+        "title": "Collector's Shortstop Chemistry Set"
       }
     },
     {
@@ -455,6 +526,10 @@
       },
       "stn": {
         "name": null
+      },
+      "mannco": {
+        "slug": "collector-s-festive-flame-thrower-chemistry-set",
+        "title": "Collector's Festive Flame Thrower Chemistry Set"
       }
     },
     {
@@ -485,6 +560,13 @@
           "Mann Co. Supply Crate #1",
           "Mann Co. Supply Crate"
         ]
+      },
+      "mannco": {
+        "slug": "mann-co-supply-crate-series-1",
+        "title": "Mann Co. Supply Crate Series #1",
+        "wrong": [
+          "mann-co-supply-crate-1"
+        ]
       }
     },
     {
@@ -511,6 +593,10 @@
       },
       "stn": {
         "name": "Mann Co. Supply Crate Series #71"
+      },
+      "mannco": {
+        "slug": "mann-co-supply-crate-series-71",
+        "title": "Mann Co. Supply Crate Series #71"
       }
     },
     {
@@ -537,6 +623,10 @@
       },
       "stn": {
         "name": "Mann Co. Supply Crate Series #45"
+      },
+      "mannco": {
+        "slug": "mann-co-supply-crate-series-45",
+        "title": "Mann Co. Supply Crate Series #45"
       }
     },
     {
@@ -563,6 +653,10 @@
       },
       "stn": {
         "name": "Mann Co. Supply Munition Series #82"
+      },
+      "mannco": {
+        "slug": "mann-co-supply-munition-series-82",
+        "title": "Mann Co. Supply Munition Series #82"
       }
     },
     {
@@ -589,6 +683,10 @@
       },
       "stn": {
         "name": "Mann Co. Supply Munition Series #90"
+      },
+      "mannco": {
+        "slug": "mann-co-supply-munition-series-90",
+        "title": "Mann Co. Supply Munition Series #90"
       }
     },
     {
@@ -612,6 +710,10 @@
       },
       "stn": {
         "name": "Salvaged Mann Co. Supply Crate Series #30"
+      },
+      "mannco": {
+        "slug": "salvaged-mann-co-supply-crate-series-30",
+        "title": "Salvaged Mann Co. Supply Crate Series #30"
       }
     },
     {
@@ -635,6 +737,10 @@
       },
       "stn": {
         "name": "Select Reserve Mann Co. Supply Crate Series #60"
+      },
+      "mannco": {
+        "slug": "select-reserve-mann-co-supply-crate-series-60",
+        "title": "Select Reserve Mann Co. Supply Crate Series #60"
       }
     },
     {
@@ -657,6 +763,13 @@
         "wrong": [
           "Mann Co. Strongbox"
         ]
+      },
+      "mannco": {
+        "slug": "mann-co-strongbox-series-81",
+        "title": "Mann Co. Strongbox Series #81",
+        "wrong": [
+          "mann-co-strongbox"
+        ]
       }
     },
     {
@@ -675,6 +788,10 @@
       },
       "stn": {
         "name": "Mann Co. Stockpile Crate"
+      },
+      "mannco": {
+        "slug": "mann-co-stockpile-crate",
+        "title": "Mann Co. Stockpile Crate"
       }
     },
     {
@@ -693,6 +810,10 @@
       },
       "stn": {
         "name": "Rainy Day Cosmetic Case"
+      },
+      "mannco": {
+        "slug": "rainy-day-cosmetic-case",
+        "title": "Rainy Day Cosmetic Case"
       }
     },
     {
@@ -718,6 +839,10 @@
       },
       "stn": {
         "name": "Strange Rocket Launcher"
+      },
+      "mannco": {
+        "slug": "strange-rocket-launcher",
+        "title": "Strange Rocket Launcher"
       }
     },
     {
@@ -743,6 +868,10 @@
       },
       "stn": {
         "name": "Strange Shotgun"
+      },
+      "mannco": {
+        "slug": "strange-shotgun",
+        "title": "Strange Shotgun"
       }
     },
     {
@@ -768,6 +897,10 @@
       },
       "stn": {
         "name": "Strange Pistol"
+      },
+      "mannco": {
+        "slug": "strange-pistol",
+        "title": "Strange Pistol"
       }
     },
     {
@@ -793,6 +926,10 @@
       },
       "stn": {
         "name": "Strange Medi Gun"
+      },
+      "mannco": {
+        "slug": "strange-medi-gun",
+        "title": "Strange Medi Gun"
       }
     },
     {
@@ -818,6 +955,10 @@
       },
       "stn": {
         "name": "Strange Invis Watch"
+      },
+      "mannco": {
+        "slug": "strange-invis-watch",
+        "title": "Strange Invis Watch"
       }
     },
     {
@@ -843,6 +984,10 @@
       },
       "stn": {
         "name": "Strange Sapper"
+      },
+      "mannco": {
+        "slug": "strange-sapper",
+        "title": "Strange Sapper"
       }
     },
     {
@@ -868,6 +1013,10 @@
       },
       "stn": {
         "name": "Strange Construction PDA"
+      },
+      "mannco": {
+        "slug": "strange-construction-pda",
+        "title": "Strange Construction PDA"
       }
     },
     {
@@ -893,6 +1042,10 @@
       },
       "stn": {
         "name": "Strange Scattergun"
+      },
+      "mannco": {
+        "slug": "strange-scattergun",
+        "title": "Strange Scattergun"
       }
     },
     {
@@ -915,6 +1068,10 @@
       },
       "stn": {
         "name": "Strange Knife"
+      },
+      "mannco": {
+        "slug": "strange-knife",
+        "title": "Strange Knife"
       }
     },
     {
@@ -945,6 +1102,10 @@
         "wrong": [
           "Strange Professional Killstreak Australium Rocket Launcher"
         ]
+      },
+      "mannco": {
+        "slug": "strange-professional-killstreak-australium-rocket-launcher",
+        "title": "Strange Professional Killstreak Australium Rocket Launcher"
       }
     },
     {
@@ -971,6 +1132,13 @@
         "name": null,
         "wrong": [
           "Strange Professional Killstreak Rocket Launcher"
+        ]
+      },
+      "mannco": {
+        "slug": "strange-festivized-professional-killstreak-scattergun",
+        "title": "Strange Festivized Professional Killstreak Scattergun",
+        "wrong": [
+          "strange-professional-killstreak-festivized-scattergun"
         ]
       }
     },
@@ -999,6 +1167,10 @@
           "Festivized Scattergun",
           "Strange Festivized Rocket Launcher"
         ]
+      },
+      "mannco": {
+        "slug": "festivized-scattergun",
+        "title": "Festivized Scattergun"
       }
     },
     {
@@ -1021,6 +1193,10 @@
       },
       "stn": {
         "name": "Strange Golden Frying Pan"
+      },
+      "mannco": {
+        "slug": "strange-golden-frying-pan",
+        "title": "Strange Golden Frying Pan"
       }
     },
     {
@@ -1043,6 +1219,10 @@
       },
       "stn": {
         "name": "Collector's Rocket Launcher"
+      },
+      "mannco": {
+        "slug": "collector-s-rocket-launcher",
+        "title": "Collector's Rocket Launcher"
       }
     },
     {
@@ -1068,6 +1248,10 @@
       },
       "stn": {
         "name": "Genuine Red-Tape Recorder"
+      },
+      "mannco": {
+        "slug": "genuine-red-tape-recorder",
+        "title": "Genuine Red-Tape Recorder"
       }
     },
     {
@@ -1093,6 +1277,10 @@
       },
       "stn": {
         "name": "Genuine Arkham Cowl"
+      },
+      "mannco": {
+        "slug": "genuine-arkham-cowl",
+        "title": "Genuine Arkham Cowl"
       }
     },
     {
@@ -1118,6 +1306,14 @@
       },
       "stn": {
         "name": "The Red-Tape Recorder"
+      },
+      "mannco": {
+        "slug": "the-red-tape-recorder",
+        "title": "The Red-Tape Recorder",
+        "wrong": [
+          "red-tape-recorder",
+          "the-red-tape-recorder-1"
+        ]
       }
     },
     {
@@ -1143,6 +1339,10 @@
       },
       "stn": {
         "name": "Strange Flying Guillotine"
+      },
+      "mannco": {
+        "slug": "strange-flying-guillotine",
+        "title": "Strange Flying Guillotine"
       }
     },
     {
@@ -1168,6 +1368,10 @@
       },
       "stn": {
         "name": "Vintage Lugermorph"
+      },
+      "mannco": {
+        "slug": "vintage-lugermorph",
+        "title": "Vintage Lugermorph"
       }
     },
     {
@@ -1193,6 +1397,10 @@
       },
       "stn": {
         "name": "Name Tag"
+      },
+      "mannco": {
+        "slug": "name-tag",
+        "title": "Name Tag"
       }
     },
     {
@@ -1218,6 +1426,10 @@
       },
       "stn": {
         "name": "Pyrovision Goggles"
+      },
+      "mannco": {
+        "slug": "pyrovision-goggles",
+        "title": "Pyrovision Goggles"
       }
     },
     {
@@ -1246,6 +1458,10 @@
       },
       "stn": {
         "name": "Red Rock Roscoe Pistol (Field-Tested)"
+      },
+      "mannco": {
+        "slug": "red-rock-roscoe-pistol-field-tested",
+        "title": "Red Rock Roscoe Pistol (Field-Tested)"
       }
     },
     {
@@ -1270,6 +1486,10 @@
       },
       "stn": {
         "name": "Strange Red Rock Roscoe Pistol (Field-Tested)"
+      },
+      "mannco": {
+        "slug": "strange-red-rock-roscoe-pistol-field-tested",
+        "title": "Strange Red Rock Roscoe Pistol (Field-Tested)"
       }
     },
     {
@@ -1298,6 +1518,10 @@
         "wrong": [
           "Strange Professional Killstreak Red Rock Roscoe Pistol (Field-Tested)"
         ]
+      },
+      "mannco": {
+        "slug": "strange-professional-killstreak-red-rock-roscoe-pistol-field-tested",
+        "title": "Strange Professional Killstreak Red Rock Roscoe Pistol (Field-Tested)"
       }
     },
     {
@@ -1323,6 +1547,13 @@
       },
       "stn": {
         "name": "Unusual Hot Red Rock Roscoe Pistol (Field-Tested)"
+      },
+      "mannco": {
+        "slug": "hot-unusual-red-rock-roscoe-pistol-field-tested",
+        "title": "Hot Unusual Red Rock Roscoe Pistol (Field-Tested)",
+        "wrong": [
+          "hot-red-rock-roscoe-pistol-field-tested"
+        ]
       }
     },
     {
@@ -1347,6 +1578,10 @@
       },
       "stn": {
         "name": "Quack Canvassed Rocket Launcher (Field-Tested)"
+      },
+      "mannco": {
+        "slug": "quack-canvassed-rocket-launcher-field-tested",
+        "title": "Quack Canvassed Rocket Launcher (Field-Tested)"
       }
     },
     {
@@ -1375,6 +1610,13 @@
       },
       "stn": {
         "name": "Wrapped Reviver Mk.II War Paint (Field-Tested)"
+      },
+      "mannco": {
+        "slug": "wrapped-reviver-mkii-war-paint-field-tested",
+        "title": "Wrapped Reviver Mk.II War Paint (Field-Tested)",
+        "wrong": [
+          "wrapped-reviver-mk-ii-war-paint-field-tested"
+        ]
       }
     },
     {
@@ -1402,6 +1644,10 @@
       },
       "stn": {
         "name": "Bloom Buffed War Paint (Field-Tested)"
+      },
+      "mannco": {
+        "slug": "bloom-buffed-war-paint-field-tested",
+        "title": "Bloom Buffed War Paint (Field-Tested)"
       }
     },
     {
@@ -1426,6 +1672,10 @@
       },
       "stn": {
         "name": "Strange Wrapped Reviver Mk.II War Paint (Field-Tested)"
+      },
+      "mannco": {
+        "slug": "strange-wrapped-reviver-mk-ii-war-paint-field-tested",
+        "title": "Strange Wrapped Reviver Mk.II War Paint (Field-Tested)"
       }
     },
     {
@@ -1455,6 +1705,13 @@
         "wrong": [
           "Unusual Team Captain"
         ]
+      },
+      "mannco": {
+        "slug": "burning-flames-unusual-team-captain",
+        "title": "Burning Flames Unusual Team Captain",
+        "wrong": [
+          "unusual-burning-flames-team-captain"
+        ]
       }
     },
     {
@@ -1474,6 +1731,10 @@
       },
       "stn": {
         "name": "Unusual Haunted Ghosts Team Captain"
+      },
+      "mannco": {
+        "slug": "haunted-ghosts-unusual-team-captain",
+        "title": "Haunted Ghosts Unusual Team Captain"
       }
     },
     {
@@ -1502,6 +1763,10 @@
           "Strange Unusual Burning Flames Team Captain",
           "Strange Burning Flames Team Captain"
         ]
+      },
+      "mannco": {
+        "slug": "burning-flames-strange-unusual-team-captain",
+        "title": "Burning Flames Strange Unusual Team Captain"
       }
     },
     {
@@ -1525,6 +1790,13 @@
       },
       "stn": {
         "name": "Unusual Infernal Flames Taunt: Soldier's Requiem"
+      },
+      "mannco": {
+        "slug": "infernal-flames-unusual-taunt-soldiers-requiem",
+        "title": "Infernal Flames Unusual Taunt: Soldier's Requiem",
+        "wrong": [
+          "infernal-flames-unusual-taunt-soldier-s-requiem"
+        ]
       }
     },
     {
@@ -1547,6 +1819,13 @@
       },
       "stn": {
         "name": "Vintage Tyrant's Helm"
+      },
+      "mannco": {
+        "slug": "vintage-tyrants-helm",
+        "title": "Vintage Tyrant's Helm",
+        "wrong": [
+          "vintage-tyrant-s-helm"
+        ]
       }
     },
     {
@@ -1565,6 +1844,10 @@
       },
       "stn": {
         "name": "Strange Vintage Tyrolean"
+      },
+      "mannco": {
+        "slug": "strange-vintage-tyrolean",
+        "title": "Strange Vintage Tyrolean"
       }
     },
     {
@@ -1592,6 +1875,10 @@
           "Strange Genuine Dread Knot",
           "Genuine Strange Dread Knot"
         ]
+      },
+      "mannco": {
+        "slug": "strange-genuine-dread-knot",
+        "title": "Strange Genuine Dread Knot"
       }
     },
     {
@@ -1614,6 +1901,10 @@
       },
       "stn": {
         "name": "Haunted Haunted Hat"
+      },
+      "mannco": {
+        "slug": "haunted-haunted-hat",
+        "title": "Haunted Haunted Hat"
       }
     },
     {
@@ -1632,6 +1923,10 @@
       },
       "stn": {
         "name": "Haunted Metal Scrap"
+      },
+      "mannco": {
+        "slug": "haunted-metal-scrap",
+        "title": "Haunted Metal Scrap"
       }
     },
     {
@@ -1657,6 +1952,10 @@
         "wrong": [
           "Self-Made Team Captain"
         ]
+      },
+      "mannco": {
+        "slug": "self-made-team-captain",
+        "title": "Self-Made Team Captain"
       }
     },
     {
@@ -1679,6 +1978,13 @@
       },
       "stn": {
         "name": "Non-Craftable Team Captain"
+      },
+      "mannco": {
+        "slug": "uncraftable-the-team-captain",
+        "title": "The Team Captain",
+        "wrong": [
+          "uncraftable-team-captain"
+        ]
       }
     },
     {
@@ -1697,6 +2003,10 @@
       },
       "stn": {
         "name": "Non-Craftable Strange Air Strike"
+      },
+      "mannco": {
+        "slug": "uncraftable-strange-air-strike",
+        "title": "Strange Air Strike"
       }
     },
     {
@@ -1719,6 +2029,10 @@
       },
       "stn": {
         "name": "Mann Co. Supply Crate Key"
+      },
+      "mannco": {
+        "slug": "mann-co-supply-crate-key",
+        "title": "Mann Co. Supply Crate Key"
       }
     },
     {
@@ -1741,6 +2055,10 @@
       },
       "stn": {
         "name": "Non-Craftable Tour of Duty Ticket"
+      },
+      "mannco": {
+        "slug": "uncraftable-tour-of-duty-ticket",
+        "title": "Tour of Duty Ticket"
       }
     },
     {
@@ -1766,6 +2084,13 @@
         "wrong": [
           "Paint: An Extraordinary Abundance of Tinge"
         ]
+      },
+      "mannco": {
+        "slug": "an-extraordinary-abundance-of-tinge",
+        "title": "An Extraordinary Abundance of Tinge",
+        "wrong": [
+          "paint-an-extraordinary-abundance-of-tinge"
+        ]
       }
     },
     {
@@ -1788,6 +2113,10 @@
       },
       "stn": {
         "name": "Strange Part: Killstreaks Ended"
+      },
+      "mannco": {
+        "slug": "strange-part-killstreaks-ended",
+        "title": "Strange Part: Killstreaks Ended"
       }
     }
   ]

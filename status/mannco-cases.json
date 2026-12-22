@@ -1,0 +1,21 @@
+{
+ "site": "mannco",
+ "kind": "cases",
+ "checkedAt": "2026-12-22T08:43:10.731Z",
+ "counts": {
+  "ok": 62,
+  "no-stock": 9
+ },
+ "problems": [],
+ "noStock": [
+  "strangifier-cosmetic",
+  "chemistry-collectors-festive",
+  "weapon-collectors",
+  "skin-unusual",
+  "war-paint-strange",
+  "unusual-strange",
+  "genuine-strange",
+  "haunted-metal-scrap",
+  "self-made"
+ ]
+}
