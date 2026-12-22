@@ -711,6 +711,376 @@
   "30073": "Dark Age Defender Strangifier Chemistry Set Series #2",
   "30132": "Blood Banker Strangifier Chemistry Set Series #2"
  },
+ "respelled": {
+  "Archers Groundings": "Archer's Groundings",
+  "B-ankh!": "B-Ankh!",
+  "Balkan's Brute": "Balkans Brute",
+  "Beanie The All-Gnawing": "Beanie the All-Gnawing",
+  "Beast From Below": "Beast from Below",
+  "Brim-Full Of Bullets": "Brim-Full of Bullets",
+  "Buckaroos Hat": "Buckaroo's Hat",
+  "Claws And Infect": "Claws and Infect",
+  "Clubsy The Seal": "Clubsy the Seal",
+  "Conaghers' Utility Idol": "Conagher's Utility Idol",
+  "Creature From The Heap": "Creature from the Heap",
+  "D-eye-monds": "D-Eye-Monds",
+  "Das Ubersternmann": "Das Übersternmann",
+  "Eliminators Safeguard": "Eliminator's Safeguard",
+  "Eye-see-you": "Eye-See-You",
+  "Festive Flip-thwomps": "Festive Flip-Thwomps",
+  "Force-A-Nature": "Force-a-Nature",
+  "Fur-lined Fighter": "Fur-Lined Fighter",
+  "Hat With No Name": "Hat with No Name",
+  "Hat of Undeniable Wealth And Respect": "Hat of Undeniable Wealth and Respect",
+  "Head Of Defense": "Head of Defense",
+  "Helmet Without a Home": "Helmet without a Home",
+  "Hillbilly Speed-Bump": "Hillbilly Speed Bump",
+  "Hypno-eyes": "Hypno-Eyes",
+  "Ivan The Inedible": "Ivan the Inedible",
+  "L'Etranger": "L'Étranger",
+  "Medic Mech-bag": "Medic Mech-Bag",
+  "Melody Of Misery": "Melody of Misery",
+  "Outta' Sight": "Outta Sight",
+  "Pop-eyes": "Pop-Eyes",
+  "Professional's Pom Pom": "Professional's Pom-Pom",
+  "Round-A-Bout": "Round-a-Bout",
+  "Second-head Headwear": "Second-Head Headwear",
+  "Semi-tame Trapper's Hat": "Semi-Tame Trapper's Hat",
+  "Shortness Of Breath": "Shortness of Breath",
+  "Spy-cicle": "Spy-Cicle",
+  "Tail From the Crypt": "Tail from the Crypt",
+  "Taunt: Buy A Life": "Taunt: Buy a Life",
+  "Taunt: The Scaredy-cat!": "Taunt: The Scaredy-Cat!",
+  "Terror-antula": "Terror-Antula",
+  "Towering Pile Of Presents": "Towering Pile of Presents",
+  "Towering Pillar Of Summer Shades": "Towering Pillar of Summer Shades",
+  "Train Of Thought": "Train of Thought",
+  "U-clank-a": "U-Clank-A",
+  "Ubersaw": "Übersaw",
+  "Veterans Attire": "Veteran's Attire",
+  "Vive La France": "Vive la France",
+  "Wrap-A-Khamon": "Wrap-a-Khamon"
+ },
+ "notOnSteam": [
+  [
+   0,
+   46
+  ],
+  [
+   56,
+   120
+  ],
+  [
+   122,
+   125
+  ],
+  [
+   127,
+   142
+  ],
+  [
+   144,
+   161
+  ],
+  [
+   163,
+   232
+  ],
+  [
+   234,
+   239
+  ],
+  [
+   241,
+   286
+  ],
+  288,
+  [
+   290,
+   291
+  ],
+  [
+   294,
+   331
+  ],
+  [
+   337,
+   427
+  ],
+  [
+   432,
+   471
+  ],
+  [
+   473,
+   485
+  ],
+  489,
+  [
+   493,
+   598
+  ],
+  [
+   600,
+   653
+  ],
+  [
+   655,
+   657
+  ],
+  660,
+  [
+   666,
+   668
+  ],
+  [
+   670,
+   698
+  ],
+  [
+   701,
+   722
+  ],
+  [
+   726,
+   727
+  ],
+  [
+   730,
+   757
+  ],
+  [
+   759,
+   790
+  ],
+  [
+   792,
+   838
+  ],
+  [
+   840,
+   927
+  ],
+  [
+   929,
+   1003
+  ],
+  [
+   1005,
+   1006
+  ],
+  [
+   1008,
+   1026
+  ],
+  [
+   1028,
+   1035
+  ],
+  [
+   1038,
+   1067
+  ],
+  [
+   1069,
+   1077
+  ],
+  [
+   1087,
+   1120
+  ],
+  [
+   1123,
+   1140
+  ],
+  1146,
+  [
+   1150,
+   1155
+  ],
+  [
+   1157,
+   1164
+  ],
+  [
+   1168,
+   1175
+  ],
+  [
+   1177,
+   1197
+  ],
+  [
+   1199,
+   1899
+  ],
+  [
+   5000,
+   5018
+  ],
+  5075,
+  5607,
+  [
+   5616,
+   5626
+  ],
+  5658,
+  5718,
+  5763,
+  [
+   5768,
+   5769
+  ],
+  [
+   5771,
+   5773
+  ],
+  [
+   5779,
+   5780
+  ],
+  5869,
+  5886,
+  5900,
+  5910,
+  5923,
+  5936,
+  5945,
+  5955,
+  5966,
+  5974,
+  5984,
+  [
+   8000,
+   8899
+  ],
+  [
+   8939,
+   9257
+  ],
+  [
+   9260,
+   9535
+  ],
+  [
+   9537,
+   14999
+  ],
+  [
+   18500,
+   19408
+  ],
+  [
+   30000,
+   30477
+  ],
+  30482,
+  [
+   30484,
+   30572
+  ],
+  30601,
+  [
+   30607,
+   30618
+  ],
+  [
+   30670,
+   30671
+  ],
+  [
+   30720,
+   30741
+  ],
+  [
+   30757,
+   30763
+  ],
+  [
+   30839,
+   30845
+  ],
+  30876,
+  [
+   30917,
+   30922
+  ],
+  [
+   31140,
+   31141
+  ],
+  [
+   31153,
+   31162
+  ],
+  [
+   31201,
+   31207
+  ],
+  31226,
+  31231,
+  [
+   31233,
+   31239
+  ],
+  [
+   31286,
+   31292
+  ],
+  31317,
+  [
+   31319,
+   31322
+  ],
+  [
+   31347,
+   31354
+  ],
+  [
+   31380,
+   31382
+  ],
+  [
+   31412,
+   31414
+  ],
+  [
+   31438,
+   31441
+  ],
+  [
+   31465,
+   31468
+  ],
+  [
+   31491,
+   31493
+  ],
+  [
+   31518,
+   31521
+  ],
+  [
+   31545,
+   31547
+  ],
+  [
+   31572,
+   31578
+  ],
+  [
+   31602,
+   31605
+  ],
+  [
+   31630,
+   31634
+  ],
+  [
+   31658,
+   31660
+  ]
+ ],
  "paintkits": {
   "0": "Red Rock Roscoe",
   "1": "Sand Cannon",

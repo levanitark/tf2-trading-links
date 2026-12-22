@@ -4,9 +4,10 @@
 //   npm run verify -- --sweep           same, for every skin, war paint and crate in the map
 //   npm run verify -- --stn             writes out/verify-stn.js
 //   npm run verify -- --mannco          writes out/verify-mannco.js
+//   npm run verify -- --steam           checks the Steam Market right away and saves the result
 //   npm run verify -- report.json       saves the result to status/ and lists what changed
 //
-// The sites turn away scripts, so the check runs in a normal browser tab: open the site, paste the
+// The other sites turn away scripts, so the check runs in a normal browser tab: open the site, paste the
 // generated file into the DevTools console, then save the report it prints. It makes 4 requests at
 // a time on Marketplace.tf, and one at a time with a pause on STN.tf and Mannco.store.
 
@@ -14,7 +15,8 @@ import { existsSync, mkdirSync, readFileSync, writeFileSync } from "fs";
 import * as marketplace from "../lib/marketplace.js";
 import * as stn from "../lib/stn.js";
 import * as mannco from "../lib/mannco.js";
-import { loadCases, loadStnCases, loadManncoCases, sweepCases } from "../lib/cases.js";
+import * as steam from "../lib/steam.js";
+import { loadCases, loadStnCases, loadManncoCases, loadSteamCases, sweepCases } from "../lib/cases.js";
 
 const root = new URL("../", import.meta.url);
 
@@ -43,6 +45,14 @@ const SITES = {
         pause: 700,
         pagesOf: c => [c.key, ...c.wrong].filter(slug => slug !== null),
         pageUrl: slug => "https://mannco.store/item/440-" + slug,
+    },
+    steam: {
+        ...steam,
+        home: "https://steamcommunity.com/market/",
+        workers: 1,
+        pause: 7000,
+        pagesOf: c => [c.key],
+        pageUrl: name => "https://steamcommunity.com/market/listings/440/" + encodeURIComponent(name),
     },
 };
 
@@ -96,8 +106,8 @@ export function changes(before, after) {
         .map(([id, from, to]) => `${id}: ${from} -> ${to}`);
 }
 
-function save(file) {
-    const report = JSON.parse(readFileSync(file, "utf8"));
+function save(json, file) {
+    const report = JSON.parse(json);
     if (!Object.hasOwn(SITES, report.site) || !["cases", "sweep"].includes(report.kind) || !Array.isArray(report.problems) || !Array.isArray(report.noStock)) throw new Error(`${file} is not a verify report`);
     const target = new URL(`status/${report.site}-${report.kind}.json`, root);
     const before = existsSync(target) ? JSON.parse(readFileSync(target, "utf8")) : null;
@@ -112,7 +122,10 @@ if (import.meta.main) {
     const args = process.argv.slice(2);
     const file = args.find(a => !a.startsWith("--"));
     if (file) {
-        save(file);
+        save(readFileSync(file, "utf8"), file);
+    } else if (args.includes("--steam")) {
+        await (0, eval)(browserScript(loadSteamCases(), "cases", "steam")); // our own script, as in a browser
+        save(globalThis.tradingLinksReport, "the Steam check");
     } else {
         const site = args.includes("--stn") ? "stn" : args.includes("--mannco") ? "mannco" : "marketplace";
         if (site !== "marketplace" && args.includes("--sweep")) throw new Error("--sweep is for Marketplace.tf only");

@@ -16,7 +16,8 @@ with the right name and nothing for sale, so mistakes are easy to miss.
 | [docs/marketplace-tf.md](docs/marketplace-tf.md) | Marketplace.tf rules and exceptions |
 | [docs/stn-tf.md](docs/stn-tf.md) | STN.tf names and what it doesn't have |
 | [docs/mannco-store.md](docs/mannco-store.md) | Mannco.store links and their two styles |
-| [docs/other-sites.md](docs/other-sites.md) | PriceDB, Steam Market and others |
+| [docs/steam-market.md](docs/steam-market.md) | Steam Market names, and what isn't sold there |
+| [docs/other-sites.md](docs/other-sites.md) | PriceDB, Gladiator.tf and others |
 | [data/defindex-map.json](data/defindex-map.json) | Which code to use, as data for your own project |
 | [data/mannco-slugs.json](data/mannco-slugs.json) | Which style a Mannco.store link has |
 | [data/cases.json](data/cases.json) | Test items: backpack.tf's data in, expected link out |
@@ -29,9 +30,10 @@ with the right name and nothing for sale, so mistakes are easy to miss.
 | Marketplace.tf | Verified: 64 test items and all 379 skins, War Paints and numbered crates | 2026-12-22 |
 | STN.tf | Verified: 70 test items, and the rules against STN's full item list | 2026-12-22 |
 | Mannco.store | Verified: 71 test items, and the rules against Mannco's full item list | 2026-12-22 |
+| Steam Market | Verified: 65 test items (12 had no seller), and the rules against 4,440 market names | 2026-12-22 |
 | PriceDB | Partly checked | 2026-12-22 |
 | backpack.tf | Page data checked, links partly | 2026-12-22 |
-| Steam Market, Gladiator.tf, Archivist.tf, next.backpack.tf | Not verified | |
+| Gladiator.tf, Archivist.tf, next.backpack.tf | Not verified | |
 
 ## Use it in a project
 
@@ -41,7 +43,7 @@ There is no library, so it works from any language. Write your own link builder,
    [docs/marketplace-tf.md](docs/marketplace-tf.md#which-defindex).
 2. Copy `data/cases.json` into your tests. For each case, build the link from `backpack.data` and
    `backpack.title`, and compare it with `marketplace.sku`,
-   `stn.name` or `mannco.slug`. `null` means that there should
+   `stn.name`, `mannco.slug` or `steam.name`. `null` means that there should
    be no link. A few items have no `marketplace`, because they weren't checked there.
 
 ## Check it again
@@ -51,7 +53,8 @@ Do this after a TF2 update, or when a link looks wrong. Needs Node.js 24 or newe
 1. `npm run update-data` refreshes the codes from the TF2 item schema.
 2. `npm run verify` writes `out/verify-marketplace.js`. Add `-- --sweep` to check every skin, War
    Paint and crate instead of the test items, `-- --stn` to check STN.tf (`out/verify-stn.js`) or
-   `-- --mannco` to check Mannco.store (`out/verify-mannco.js`).
+   `-- --mannco` to check Mannco.store (`out/verify-mannco.js`). `npm run verify -- --steam` needs no
+   browser: it checks the Steam Market right away, takes about 8 minutes and updates `status/` itself.
 3. Open <https://marketplace.tf>, <https://stntrading.eu> or <https://mannco.store>, paste that file into the DevTools console
    and wait (about 20 seconds, 90 for the sweep, 2 minutes for STN.tf and Mannco.store).
 4. Run `copy(tradingLinksReport)` in the console and save it as `report.json`.

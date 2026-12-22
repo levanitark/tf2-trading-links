@@ -1,0 +1,24 @@
+{
+ "site": "steam",
+ "kind": "cases",
+ "checkedAt": "2026-12-22T09:24:01.723Z",
+ "counts": {
+  "ok": 53,
+  "no-stock": 12
+ },
+ "problems": [],
+ "noStock": [
+  "strangifier-cosmetic",
+  "strangifier-uncraftable",
+  "chemistry-collectors",
+  "chemistry-collectors-festive",
+  "weapon-golden-frying-pan",
+  "weapon-collectors",
+  "skin-strange-killstreak",
+  "skin-unusual",
+  "skin-from-war-paint",
+  "war-paint-strange",
+  "unusual-strange",
+  "genuine-strange"
+ ]
+}

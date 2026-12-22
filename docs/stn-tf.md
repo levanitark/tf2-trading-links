@@ -28,6 +28,8 @@ An unknown item gives HTTP 200 with the title "Item not found!", so check the ti
 | Cases, Reels, Stockpile Crates | `Rainy Day Cosmetic Case` | with a number |
 | Paint | `An Extraordinary Abundance of Tinge` | `Paint: …` |
 
+- STN ignores upper and lower case, but not accents. `Strange L'Etranger` works and `Strange L'Étranger`
+  doesn't, although that's the current name. See [renamed items](steam-market.md#renamed-items).
 - Specialized and Professional kits and Fabricators open one with a sheen, such as
   `… Kit With Fire Horns and Team Shine`. That is STN's redirect.
 - `Limited Late Summer Crate` works with and without `Series #86`.

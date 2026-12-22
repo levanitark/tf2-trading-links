@@ -4,8 +4,10 @@ import { readFileSync } from "fs";
 import { parsePage, evaluate } from "../lib/marketplace.js";
 import * as stn from "../lib/stn.js";
 import * as mannco from "../lib/mannco.js";
-import { loadCases, loadStnCases, loadManncoCases, sweepCases } from "../lib/cases.js";
+import * as steam from "../lib/steam.js";
+import { loadCases, loadStnCases, loadManncoCases, loadSteamCases, sweepCases } from "../lib/cases.js";
 import { browserScript, changes } from "../tools/verify.mjs";
+import { notOnSteam } from "../tools/update-data.mjs";
 
 const read = file => JSON.parse(readFileSync(new URL(`../data/${file}`, import.meta.url), "utf8"));
 const html = (title, stock) => `<meta property="og:title" content="${title}" /><div class="current-bids">\n\t${stock}\n</div>`;
@@ -114,6 +116,27 @@ test("Mannco.store: reads pages, and unreadable ones are never a pass", () => {
     assert.equal(result(null, { ball: missing }, ["ball"]), "ok");
 });
 
+test("Steam: reads listed, not listed and unclear pages", () => {
+    const listed = String.raw`x{\"success\":true,\"appid\":440} \\\"cSellOrders\\\":34,`;
+    const none = String.raw`x{\"success\":false,\"debug\":\"Failed to load item description\"}`;
+    assert.deepEqual(steam.parsePage(200, listed), { status: 200, listed: 34 });
+    assert.deepEqual(steam.parsePage(200, none), { status: 200, listed: 0 });
+    assert.equal(steam.parsePage(200, String.raw`{\"success\":false,\"debug\":\"Busy\"}`).listed, null);
+    assert.equal(steam.parsePage(200, "<title>Market Item</title>").listed, null);
+    assert.equal(steam.parsePage(429, none).listed, null);
+    const result = page => steam.evaluate([{ id: "x", key: "Bat" }], page ? { Bat: page } : {})[0].result;
+    assert.equal(result({ status: 200, listed: 2 }), "ok");
+    assert.equal(result({ status: 200, listed: 0 }), "no-stock");
+    assert.equal(result({ status: 429, listed: null }), "not-checked");
+    assert.equal(result(), "not-checked");
+});
+
+test("Steam: Unique gear is sold only from a collection or as an exception", () => {
+    const item = (defindex, name, item_class = "tf_wearable") => ({ defindex, name, item_name: name, item_class });
+    const items = [item(1, "Craft Hat"), item(2, "Bat", "tf_weapon_bat"), item(3, "Case Hat"), item(4, "Old Hat"), item(5, "Earbuds"), item(6, "Key", "tool"), item(9, "Taunt", "no_entity")];
+    assert.deepEqual(notOnSteam(items, { a: { items: { rare: { "Case Hat": "1" } } } }, ["Earbuds"]), [[1, 2], 4, 9]);
+});
+
 test("lists what changed between two runs", () => {
     const ok = { problems: [], noStock: [] };
     const failed = { problems: [{ id: "x", result: "fail", notes: [] }], noStock: ["y"] };
@@ -129,6 +152,7 @@ test("cases are complete and unique", () => {
         assert.ok(c.backpack.path.startsWith("/stats/") && c.backpack.data.defindex && c.backpack.title, c.id);
         assert.ok(c.stn.name === null || c.stn.name, c.id);
         assert.ok(!c.stn.wrong?.includes(c.stn.name), c.id);
+        assert.ok(c.steam.name === null || c.steam.name, c.id);
         assert.ok(c.mannco.slug === null || (/^[a-z0-9]+(-[a-z0-9]+)*$/.test(c.mannco.slug) && c.mannco.title), c.id);
         assert.ok(!c.mannco.wrong?.includes(c.mannco.slug), c.id);
         if (!c.marketplace || c.marketplace.sku === null) continue;
@@ -142,6 +166,7 @@ test("cases are complete and unique", () => {
     assert.equal(loadCases().length, cases.filter(c => c.marketplace).length - 1); // the kit without a target has no page
     assert.ok(loadStnCases().length > 50);
     assert.ok(loadManncoCases().length > 50);
+    assert.ok(loadSteamCases().length > 50);
 });
 
 test("the map is consistent", () => {

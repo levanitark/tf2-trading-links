@@ -20,7 +20,28 @@ const attr = (gameItem, name) => {
     return value === undefined ? null : Number(typeof value === "object" ? value.value : value);
 };
 
-export function buildMap({ schemaItems, gameItems, paintkits, curated }) {
+// Unique weapons, wearables, taunts, tokens and metal can only be sold on the Steam Market when they
+// belong to a collection (case items), or are one of the exceptions in curated.steamUniques.
+// Returns their defindexes, with neighbours joined: [35, [37, 40]].
+export function notOnSteam(items, collections, steamUniques) {
+    const inCollection = new Set();
+    const walk = node => {
+        for (const [key, value] of Object.entries(node ?? {})) value && typeof value === "object" ? walk(value) : inCollection.add(key);
+    };
+    for (const collection of Object.values(collections)) walk(collection.items);
+    const sold = i => inCollection.has(i.name) || steamUniques.includes(i.item_name);
+    const isGear = i => /^(tf_weapon|tf_wearable|saxxy|no_entity|class_token|slot_token|tf_powerup_bottle)/.test(i.item_class) || i.craft_material_type === "craft_bar";
+    const ranges = [];
+    let range = null;
+    for (const item of [...items].sort((a, b) => a.defindex - b.defindex)) {
+        if (!isGear(item) || sold(item)) range = null;
+        else if (range) range[1] = item.defindex;
+        else ranges.push(range = [item.defindex, item.defindex]);
+    }
+    return ranges.map(([from, to]) => (from === to ? from : [from, to]));
+}
+
+export function buildMap({ schemaItems, gameItems, paintkits, collections, curated }) {
     const items = Object.values(schemaItems);
     const map = {
         stockWeapons: {}, // default weapon → the version that can be traded
@@ -33,6 +54,8 @@ export function buildMap({ schemaItems, gameItems, paintkits, curated }) {
         vintage: curated.vintage,
         chemistrySets: { strangifier: {}, strangifierDefault: curated.chemistrySets.strangifier.default, collectors: curated.chemistrySets.collectors },
         stnChemistrySets: curated.stnChemistrySets, // target defindex → name on STN.tf
+        respelled: curated.respelled, // old name, still used by some sites → current name
+        notOnSteam: notOnSteam(items, collections, curated.steamUniques), // as Unique: [defindex or [from, to]]
         paintkits: {}, // paintkit id → name
     };
 
@@ -71,10 +94,10 @@ export function buildMap({ schemaItems, gameItems, paintkits, curated }) {
 }
 
 if (import.meta.main) {
-    const [schemaItems, gameItems, paintkits] = await Promise.all([
-        json("/raw/schema/items"), json("/raw/items_game/items"), json("/raw/schema/paintkits"),
+    const [schemaItems, gameItems, paintkits, collections] = await Promise.all([
+        json("/raw/schema/items"), json("/raw/items_game/items"), json("/raw/schema/paintkits"), json("/raw/items_game/item_collections"),
     ]);
-    const map = buildMap({ schemaItems, gameItems, paintkits, curated: JSON.parse(readFileSync(CURATED, "utf8")) });
+    const map = buildMap({ schemaItems, gameItems, paintkits, collections, curated: JSON.parse(readFileSync(CURATED, "utf8")) });
     const count = o => Object.keys(o).length;
     const skins = Object.values(map.skins).reduce((n, s) => n + count(s), 0);
     writeFileSync(OUT, JSON.stringify({ generatedAt: new Date().toISOString().slice(0, 10), ...map }, null, 1) + "\n");

@@ -41,7 +41,8 @@ if (items.length < 200000) throw new Error(`only ${items.length} items: one of t
 const res = await fetch("https://schema.autobot.tf/raw/schema/items");
 if (!res.ok) throw new Error(`${res.status} for the TF2 schema`);
 const schema = await res.json();
-const data = buildSlugData(items, Object.values(schema.value ?? schema));
+const { respelled } = JSON.parse(readFileSync(new URL("../data/curated.json", import.meta.url), "utf8"));
+const data = buildSlugData(items, Object.values(schema.value ?? schema), respelled);
 
 // Every item must lead to its own page, or to the other page of the same item.
 const known = new Set(items.map(i => i.url));
