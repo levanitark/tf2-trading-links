@@ -39,6 +39,9 @@
       },
       "steam": {
         "name": "Professional Killstreak Your Eternal Reward Kit"
+      },
+      "next": {
+        "name": "Non-Craftable Professional Killstreak Your Eternal Reward Kit"
       }
     },
     {
@@ -73,6 +76,9 @@
       },
       "steam": {
         "name": "Specialized Killstreak Rocket Launcher Kit"
+      },
+      "next": {
+        "name": "Non-Craftable Specialized Killstreak Rocket Launcher Kit"
       }
     },
     {
@@ -110,6 +116,9 @@
       },
       "steam": {
         "name": "Killstreak Rocket Launcher Kit"
+      },
+      "next": {
+        "name": "Non-Craftable Killstreak Rocket Launcher Kit"
       }
     },
     {
@@ -141,6 +150,9 @@
       },
       "steam": {
         "name": "Killstreak Axtinguisher Kit"
+      },
+      "next": {
+        "name": "Non-Craftable Killstreak Axtinguisher Kit"
       }
     },
     {
@@ -170,6 +182,9 @@
       },
       "steam": {
         "name": null
+      },
+      "next": {
+        "name": "Non-Craftable Professional Killstreak Kit"
       }
     },
     {
@@ -203,6 +218,9 @@
         "title": "Professional Killstreak Rocket Launcher Kit Fabricator"
       },
       "steam": {
+        "name": "Professional Killstreak Rocket Launcher Kit Fabricator"
+      },
+      "next": {
         "name": "Professional Killstreak Rocket Launcher Kit Fabricator"
       }
     },
@@ -238,6 +256,9 @@
       },
       "steam": {
         "name": "Specialized Killstreak Scattergun Kit Fabricator"
+      },
+      "next": {
+        "name": "Specialized Killstreak Scattergun Kit Fabricator"
       }
     },
     {
@@ -270,6 +291,9 @@
         "title": "Team Captain Strangifier"
       },
       "steam": {
+        "name": "Team Captain Strangifier"
+      },
+      "next": {
         "name": "Team Captain Strangifier"
       }
     },
@@ -307,6 +331,9 @@
       },
       "steam": {
         "name": "Team Captain Strangifier"
+      },
+      "next": {
+        "name": "Non-Craftable Team Captain Strangifier"
       }
     },
     {
@@ -341,6 +368,9 @@
       },
       "steam": {
         "name": "Phlogistinator Strangifier"
+      },
+      "next": {
+        "name": "Phlogistinator Strangifier"
       }
     },
     {
@@ -373,6 +403,9 @@
         "title": "Pomson 6000 Strangifier"
       },
       "steam": {
+        "name": "Pomson 6000 Strangifier"
+      },
+      "next": {
         "name": "Pomson 6000 Strangifier"
       }
     },
@@ -413,6 +446,9 @@
       },
       "steam": {
         "name": "Unusual Taunt: Soldier's Requiem Unusualifier"
+      },
+      "next": {
+        "name": "Non-Craftable Unusual Taunt: Soldier's Requiem Unusualifier"
       }
     },
     {
@@ -451,6 +487,9 @@
       },
       "steam": {
         "name": "All-Father Strangifier Chemistry Set Series #1"
+      },
+      "next": {
+        "name": "All-Father Strangifier Chemistry Set"
       }
     },
     {
@@ -483,6 +522,9 @@
         "title": "Merc's Pride Scarf Strangifier Chemistry Set"
       },
       "steam": {
+        "name": "Merc's Pride Scarf Strangifier Chemistry Set"
+      },
+      "next": {
         "name": "Merc's Pride Scarf Strangifier Chemistry Set"
       }
     },
@@ -517,6 +559,9 @@
       },
       "steam": {
         "name": "Blood Banker Strangifier Chemistry Set Series #2"
+      },
+      "next": {
+        "name": "Blood Banker Strangifier Chemistry Set"
       }
     },
     {
@@ -552,6 +597,9 @@
       },
       "steam": {
         "name": "Collector's Shortstop Chemistry Set"
+      },
+      "next": {
+        "name": "Collector's Shortstop Chemistry Set"
       }
     },
     {
@@ -580,6 +628,9 @@
         "title": "Collector's Festive Flame Thrower Chemistry Set"
       },
       "steam": {
+        "name": "Collector's Festive Flame Thrower Chemistry Set"
+      },
+      "next": {
         "name": "Collector's Festive Flame Thrower Chemistry Set"
       }
     },
@@ -621,6 +672,9 @@
       },
       "steam": {
         "name": "Mann Co. Supply Crate Series #1"
+      },
+      "next": {
+        "name": "Mann Co. Supply Crate #1"
       }
     },
     {
@@ -654,6 +708,9 @@
       },
       "steam": {
         "name": "Mann Co. Supply Crate Series #71"
+      },
+      "next": {
+        "name": "Mann Co. Supply Crate #71"
       }
     },
     {
@@ -687,6 +744,9 @@
       },
       "steam": {
         "name": "Mann Co. Supply Crate Series #45"
+      },
+      "next": {
+        "name": "Mann Co. Supply Crate #45"
       }
     },
     {
@@ -720,6 +780,9 @@
       },
       "steam": {
         "name": "Mann Co. Supply Munition Series #82"
+      },
+      "next": {
+        "name": "Mann Co. Supply Munition #82"
       }
     },
     {
@@ -753,6 +816,9 @@
       },
       "steam": {
         "name": "Mann Co. Supply Munition Series #90"
+      },
+      "next": {
+        "name": "Mann Co. Supply Munition #90"
       }
     },
     {
@@ -783,6 +849,9 @@
       },
       "steam": {
         "name": "Salvaged Mann Co. Supply Crate Series #30"
+      },
+      "next": {
+        "name": "Salvaged Mann Co. Supply Crate #30"
       }
     },
     {
@@ -813,6 +882,9 @@
       },
       "steam": {
         "name": "Select Reserve Mann Co. Supply Crate Series #60"
+      },
+      "next": {
+        "name": "Select Reserve Mann Co. Supply Crate #60"
       }
     },
     {
@@ -845,6 +917,9 @@
       },
       "steam": {
         "name": "Mann Co. Strongbox Series #81"
+      },
+      "next": {
+        "name": "Mann Co. Strongbox #81"
       }
     },
     {
@@ -869,6 +944,9 @@
         "title": "Mann Co. Stockpile Crate"
       },
       "steam": {
+        "name": "Mann Co. Stockpile Crate"
+      },
+      "next": {
         "name": "Mann Co. Stockpile Crate"
       }
     },
@@ -895,6 +973,9 @@
       },
       "steam": {
         "name": "Rainy Day Cosmetic Case"
+      },
+      "next": {
+        "name": "Rainy Day Cosmetic Case #106"
       }
     },
     {
@@ -926,6 +1007,9 @@
         "title": "Strange Rocket Launcher"
       },
       "steam": {
+        "name": "Strange Rocket Launcher"
+      },
+      "next": {
         "name": "Strange Rocket Launcher"
       }
     },
@@ -959,6 +1043,9 @@
       },
       "steam": {
         "name": "Strange Shotgun"
+      },
+      "next": {
+        "name": "Strange Shotgun"
       }
     },
     {
@@ -990,6 +1077,9 @@
         "title": "Strange Pistol"
       },
       "steam": {
+        "name": "Strange Pistol"
+      },
+      "next": {
         "name": "Strange Pistol"
       }
     },
@@ -1023,6 +1113,9 @@
       },
       "steam": {
         "name": "Strange Medi Gun"
+      },
+      "next": {
+        "name": "Strange Medi Gun"
       }
     },
     {
@@ -1054,6 +1147,9 @@
         "title": "Strange Invis Watch"
       },
       "steam": {
+        "name": "Strange Invis Watch"
+      },
+      "next": {
         "name": "Strange Invis Watch"
       }
     },
@@ -1087,6 +1183,9 @@
       },
       "steam": {
         "name": "Strange Sapper"
+      },
+      "next": {
+        "name": "Strange Sapper"
       }
     },
     {
@@ -1118,6 +1217,9 @@
         "title": "Strange Construction PDA"
       },
       "steam": {
+        "name": "Strange Construction PDA"
+      },
+      "next": {
         "name": "Strange Construction PDA"
       }
     },
@@ -1151,6 +1253,9 @@
       },
       "steam": {
         "name": "Strange Scattergun"
+      },
+      "next": {
+        "name": "Strange Scattergun"
       }
     },
     {
@@ -1179,6 +1284,9 @@
         "title": "Strange Knife"
       },
       "steam": {
+        "name": "Strange Knife"
+      },
+      "next": {
         "name": "Strange Knife"
       }
     },
@@ -1217,6 +1325,9 @@
       },
       "steam": {
         "name": "Strange Professional Killstreak Australium Rocket Launcher"
+      },
+      "next": {
+        "name": "Strange Professional Killstreak Australium Rocket Launcher"
       }
     },
     {
@@ -1254,6 +1365,9 @@
       },
       "steam": {
         "name": "Strange Festivized Professional Killstreak Scattergun"
+      },
+      "next": {
+        "name": "Strange Festivized Professional Killstreak Scattergun"
       }
     },
     {
@@ -1288,6 +1402,9 @@
       },
       "steam": {
         "name": null
+      },
+      "next": {
+        "name": "Festivized Scattergun"
       }
     },
     {
@@ -1317,6 +1434,9 @@
       },
       "steam": {
         "name": "Strange Golden Frying Pan"
+      },
+      "next": {
+        "name": "Strange Golden Frying Pan"
       }
     },
     {
@@ -1345,6 +1465,9 @@
         "title": "Collector's Rocket Launcher"
       },
       "steam": {
+        "name": "Collector's Rocket Launcher"
+      },
+      "next": {
         "name": "Collector's Rocket Launcher"
       }
     },
@@ -1378,6 +1501,9 @@
       },
       "steam": {
         "name": "Genuine Red-Tape Recorder"
+      },
+      "next": {
+        "name": "Genuine Red-Tape Recorder"
       }
     },
     {
@@ -1409,6 +1535,9 @@
         "title": "Genuine Arkham Cowl"
       },
       "steam": {
+        "name": "Genuine Arkham Cowl"
+      },
+      "next": {
         "name": "Genuine Arkham Cowl"
       }
     },
@@ -1446,6 +1575,9 @@
       },
       "steam": {
         "name": null
+      },
+      "next": {
+        "name": "The Red-Tape Recorder"
       }
     },
     {
@@ -1477,6 +1609,9 @@
         "title": "Strange Flying Guillotine"
       },
       "steam": {
+        "name": "Strange Flying Guillotine"
+      },
+      "next": {
         "name": "Strange Flying Guillotine"
       }
     },
@@ -1510,6 +1645,9 @@
       },
       "steam": {
         "name": "Vintage Lugermorph"
+      },
+      "next": {
+        "name": "Vintage Lugermorph"
       }
     },
     {
@@ -1541,6 +1679,9 @@
         "title": "Name Tag"
       },
       "steam": {
+        "name": "Name Tag"
+      },
+      "next": {
         "name": "Name Tag"
       }
     },
@@ -1574,6 +1715,9 @@
       },
       "steam": {
         "name": null
+      },
+      "next": {
+        "name": "Pyrovision Goggles"
       }
     },
     {
@@ -1609,6 +1753,9 @@
       },
       "steam": {
         "name": "Red Rock Roscoe Pistol (Field-Tested)"
+      },
+      "next": {
+        "name": "Red Rock Roscoe Pistol (Field-Tested)"
       }
     },
     {
@@ -1639,6 +1786,9 @@
         "title": "Strange Red Rock Roscoe Pistol (Field-Tested)"
       },
       "steam": {
+        "name": "Strange Red Rock Roscoe Pistol (Field-Tested)"
+      },
+      "next": {
         "name": "Strange Red Rock Roscoe Pistol (Field-Tested)"
       }
     },
@@ -1675,6 +1825,9 @@
       },
       "steam": {
         "name": "Strange Professional Killstreak Red Rock Roscoe Pistol (Field-Tested)"
+      },
+      "next": {
+        "name": "Strange Professional Killstreak Red Rock Roscoe Pistol (Field-Tested)"
       }
     },
     {
@@ -1710,6 +1863,9 @@
       },
       "steam": {
         "name": "Unusual Red Rock Roscoe Pistol (Field-Tested)"
+      },
+      "next": {
+        "name": "Hot Red Rock Roscoe Pistol (Field-Tested)"
       }
     },
     {
@@ -1740,6 +1896,9 @@
         "title": "Quack Canvassed Rocket Launcher (Field-Tested)"
       },
       "steam": {
+        "name": "Quack Canvassed Rocket Launcher (Field-Tested)"
+      },
+      "next": {
         "name": "Quack Canvassed Rocket Launcher (Field-Tested)"
       }
     },
@@ -1779,6 +1938,9 @@
       },
       "steam": {
         "name": "Wrapped Reviver Mk.II War Paint (Field-Tested)"
+      },
+      "next": {
+        "name": "Wrapped Reviver Mk.II War Paint (Field-Tested)"
       }
     },
     {
@@ -1813,6 +1975,9 @@
       },
       "steam": {
         "name": "Bloom Buffed War Paint (Field-Tested)"
+      },
+      "next": {
+        "name": "Bloom Buffed War Paint (Field-Tested)"
       }
     },
     {
@@ -1843,6 +2008,9 @@
         "title": "Strange Wrapped Reviver Mk.II War Paint (Field-Tested)"
       },
       "steam": {
+        "name": "Strange Wrapped Reviver Mk.II War Paint (Field-Tested)"
+      },
+      "next": {
         "name": "Strange Wrapped Reviver Mk.II War Paint (Field-Tested)"
       }
     },
@@ -1883,6 +2051,9 @@
       },
       "steam": {
         "name": "Unusual Team Captain"
+      },
+      "next": {
+        "name": "Burning Flames Team Captain"
       }
     },
     {
@@ -1909,6 +2080,9 @@
       },
       "steam": {
         "name": "Unusual Team Captain"
+      },
+      "next": {
+        "name": "Haunted Ghosts Team Captain"
       }
     },
     {
@@ -1944,6 +2118,9 @@
       },
       "steam": {
         "name": "Strange Unusual Team Captain"
+      },
+      "next": {
+        "name": "Strange Burning Flames Team Captain"
       }
     },
     {
@@ -1977,6 +2154,9 @@
       },
       "steam": {
         "name": "Unusual Taunt: Soldier's Requiem"
+      },
+      "next": {
+        "name": "Infernal Flames Taunt: Soldier's Requiem"
       }
     },
     {
@@ -2009,6 +2189,9 @@
       },
       "steam": {
         "name": "Vintage Tyrant's Helm"
+      },
+      "next": {
+        "name": "Vintage Tyrant's Helm"
       }
     },
     {
@@ -2033,6 +2216,9 @@
         "title": "Strange Vintage Tyrolean"
       },
       "steam": {
+        "name": "Strange Vintage Tyrolean"
+      },
+      "next": {
         "name": "Strange Vintage Tyrolean"
       }
     },
@@ -2068,6 +2254,9 @@
       },
       "steam": {
         "name": "Strange Genuine Dread Knot"
+      },
+      "next": {
+        "name": "Strange Genuine Dread Knot"
       }
     },
     {
@@ -2097,6 +2286,9 @@
       },
       "steam": {
         "name": "Haunted Haunted Hat"
+      },
+      "next": {
+        "name": "Haunted Haunted Hat"
       }
     },
     {
@@ -2122,6 +2314,9 @@
       },
       "steam": {
         "name": null
+      },
+      "next": {
+        "name": "Haunted Metal Scrap"
       }
     },
     {
@@ -2154,6 +2349,9 @@
       },
       "steam": {
         "name": null
+      },
+      "next": {
+        "name": "Self-Made Team Captain"
       }
     },
     {
@@ -2186,6 +2384,9 @@
       },
       "steam": {
         "name": null
+      },
+      "next": {
+        "name": "Non-Craftable Team Captain"
       }
     },
     {
@@ -2211,6 +2412,9 @@
       },
       "steam": {
         "name": "Strange Air Strike"
+      },
+      "next": {
+        "name": "Non-Craftable Strange Air Strike"
       }
     },
     {
@@ -2239,6 +2443,9 @@
         "title": "Mann Co. Supply Crate Key"
       },
       "steam": {
+        "name": "Mann Co. Supply Crate Key"
+      },
+      "next": {
         "name": "Mann Co. Supply Crate Key"
       }
     },
@@ -2269,6 +2476,9 @@
       },
       "steam": {
         "name": "Tour of Duty Ticket"
+      },
+      "next": {
+        "name": "Non-Craftable Tour of Duty Ticket"
       }
     },
     {
@@ -2304,6 +2514,9 @@
       },
       "steam": {
         "name": "An Extraordinary Abundance of Tinge"
+      },
+      "next": {
+        "name": "An Extraordinary Abundance of Tinge"
       }
     },
     {
@@ -2332,6 +2545,9 @@
         "title": "Strange Part: Killstreaks Ended"
       },
       "steam": {
+        "name": "Strange Part: Killstreaks Ended"
+      },
+      "next": {
         "name": "Strange Part: Killstreaks Ended"
       }
     }

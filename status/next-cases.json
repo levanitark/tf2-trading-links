@@ -1,0 +1,22 @@
+{
+ "site": "next",
+ "kind": "cases",
+ "checkedAt": "2026-12-22T09:53:43.686Z",
+ "counts": {
+  "ok": 62,
+  "no-stock": 10
+ },
+ "problems": [],
+ "noStock": [
+  "strangifier-cosmetic",
+  "strangifier-uncraftable",
+  "chemistry-collectors-festive",
+  "weapon-collectors",
+  "skin-unusual",
+  "war-paint-strange",
+  "unusual-strange",
+  "genuine-strange",
+  "haunted-metal-scrap",
+  "self-made"
+ ]
+}

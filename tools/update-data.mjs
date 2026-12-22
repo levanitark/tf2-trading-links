@@ -20,6 +20,17 @@ const attr = (gameItem, name) => {
     return value === undefined ? null : Number(typeof value === "object" ? value.value : value);
 };
 
+// backpack.tf lists cases under their series number, which only the game files have:
+// { "Terrifying Trove Case": 145 }. Without the ones that say their number themselves, or have many.
+export function caseSeries(items, gameItems) {
+    const series = { "Limited Late Summer Crate": 86 }; // not in the game files
+    for (const item of items) {
+        const number = attr(gameItems[item.defindex], "set supply crate series");
+        if (number && !/ Supply (Crate|Munition)$|Keyless|#/.test(item.item_name)) series[item.item_name.replace(/^The /, "")] = number;
+    }
+    return series;
+}
+
 // Unique weapons, wearables, taunts, tokens and metal can only be sold on the Steam Market when they
 // belong to a collection (case items), or are one of the exceptions in curated.steamUniques.
 // Returns their defindexes, with neighbours joined: [35, [37, 40]].
@@ -55,6 +66,7 @@ export function buildMap({ schemaItems, gameItems, paintkits, collections, curat
         chemistrySets: { strangifier: {}, strangifierDefault: curated.chemistrySets.strangifier.default, collectors: curated.chemistrySets.collectors },
         stnChemistrySets: curated.stnChemistrySets, // target defindex → name on STN.tf
         respelled: curated.respelled, // old name, still used by some sites → current name
+        caseSeries: caseSeries(Object.values(schemaItems), gameItems), // name → number, for backpack.tf's listings
         notOnSteam: notOnSteam(items, collections, curated.steamUniques), // as Unique: [defindex or [from, to]]
         paintkits: {}, // paintkit id → name
     };

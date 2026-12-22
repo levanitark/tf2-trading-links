@@ -5,6 +5,7 @@
 //   npm run verify -- --stn             writes out/verify-stn.js
 //   npm run verify -- --mannco          writes out/verify-mannco.js
 //   npm run verify -- --steam           checks the Steam Market right away and saves the result
+//   npm run verify -- --next            same for next.backpack.tf; needs BPTF_API_TOKEN in the environment
 //   npm run verify -- report.json       saves the result to status/ and lists what changed
 //
 // The other sites turn away scripts, so the check runs in a normal browser tab: open the site, paste the
@@ -16,7 +17,8 @@ import * as marketplace from "../lib/marketplace.js";
 import * as stn from "../lib/stn.js";
 import * as mannco from "../lib/mannco.js";
 import * as steam from "../lib/steam.js";
-import { loadCases, loadStnCases, loadManncoCases, loadSteamCases, sweepCases } from "../lib/cases.js";
+import * as next from "../lib/next-backpack.js";
+import { loadCases, loadStnCases, loadManncoCases, loadSteamCases, loadNextCases, sweepCases } from "../lib/cases.js";
 
 const root = new URL("../", import.meta.url);
 
@@ -54,6 +56,15 @@ const SITES = {
         pagesOf: c => [c.key],
         pageUrl: name => "https://steamcommunity.com/market/listings/440/" + encodeURIComponent(name),
     },
+    next: {
+        parsePage: next.parsePage,
+        evaluate: next.evaluate,
+        home: "https://next.backpack.tf",
+        workers: 1,
+        pause: 1100,
+        pagesOf: c => [c.key],
+        pageUrl: name => "https://backpack.tf/api/classifieds/listings/snapshot?appid=440&sku=" + encodeURIComponent(name),
+    },
 };
 
 export function browserScript(cases, kind, site = "marketplace") {
@@ -72,7 +83,7 @@ await Promise.all(Array.from({ length: ${workers} }, async () => {
     while (queue.length && blocked < 5) {
         const key = queue.shift();
         try {
-            const res = await fetch(pageUrl(key));
+            const res = await fetch(pageUrl(key), { headers: globalThis.tradingLinksHeaders ?? {} });
             pages[key] = parsePage(res.status, await res.text());
             if (res.status === 403 || res.status === 429) blocked++;
         } catch {
@@ -123,9 +134,14 @@ if (import.meta.main) {
     const file = args.find(a => !a.startsWith("--"));
     if (file) {
         save(readFileSync(file, "utf8"), file);
-    } else if (args.includes("--steam")) {
-        await (0, eval)(browserScript(loadSteamCases(), "cases", "steam")); // our own script, as in a browser
-        save(globalThis.tradingLinksReport, "the Steam check");
+    } else if (args.includes("--steam") || args.includes("--next")) {
+        const site = args.includes("--next") ? "next" : "steam";
+        if (site === "next") {
+            if (!process.env.BPTF_API_TOKEN) throw new Error("Set BPTF_API_TOKEN to your backpack.tf access token");
+            globalThis.tradingLinksHeaders = { "X-Auth-Token": process.env.BPTF_API_TOKEN };
+        }
+        await (0, eval)(browserScript(site === "next" ? loadNextCases() : loadSteamCases(), "cases", site)); // our own script, as in a browser
+        save(globalThis.tradingLinksReport, `the ${site} check`);
     } else {
         const site = args.includes("--stn") ? "stn" : args.includes("--mannco") ? "mannco" : "marketplace";
         if (site !== "marketplace" && args.includes("--sweep")) throw new Error("--sweep is for Marketplace.tf only");

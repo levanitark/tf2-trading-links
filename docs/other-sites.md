@@ -20,6 +20,5 @@ Fabricator was found under any code tried.
 
 | Site | Format in use | Notes |
 |---|---|---|
-| Gladiator.tf | `https://gladiator.tf/sales?item=<backpack.tf name>` | Needs a login. Its robots.txt asks scripts to stay off `/sales` |
-| next.backpack.tf | `https://next.backpack.tf/classifieds/snapshots/<backpack.tf name>` | |
-| Archivist.tf | `https://archivist.tf/history?item=<backpack.tf name>&at=<YYYY-MM-DD>` | |
+| Gladiator.tf | `https://gladiator.tf/sales?item=<backpack.tf name>` | Needs a login. Its robots.txt asks scripts to stay off `/sales`, so open it by hand. On 2026-12-22 `Team Captain`, `The Team Captain`, `Non-Craftable Specialized Killstreak Scattergun Kit` and `Mann Co. Supply Crate #1` all showed data, and so did `Terrifying Trove Case #145` (see [next-backpack-tf.md](next-backpack-tf.md) for the numbers) |
+| Archivist.tf | `https://archivist.tf/history?item=<backpack.tf name>&at=<YYYY-MM-DD>` | Its robots.txt turns scripts away, so open it by hand. Only seems to have Unusuals with an effect. On 2026-12-22 `Burning Flames Team Captain`, `Unusual Burning Flames Team Captain` and `Strange Vivid Plasma California Cap` showed data. `Hot Jazzy War Paint (Factory New)`, `Strange Professional Killstreak Australium Rocket Launcher` and the first four names tried on Gladiator.tf didn't. Unusual taunts weren't tried |

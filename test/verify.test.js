@@ -5,9 +5,10 @@ import { parsePage, evaluate } from "../lib/marketplace.js";
 import * as stn from "../lib/stn.js";
 import * as mannco from "../lib/mannco.js";
 import * as steam from "../lib/steam.js";
-import { loadCases, loadStnCases, loadManncoCases, loadSteamCases, sweepCases } from "../lib/cases.js";
+import * as next from "../lib/next-backpack.js";
+import { loadCases, loadStnCases, loadManncoCases, loadSteamCases, loadNextCases, sweepCases } from "../lib/cases.js";
 import { browserScript, changes } from "../tools/verify.mjs";
-import { notOnSteam } from "../tools/update-data.mjs";
+import { caseSeries, notOnSteam } from "../tools/update-data.mjs";
 
 const read = file => JSON.parse(readFileSync(new URL(`../data/${file}`, import.meta.url), "utf8"));
 const html = (title, stock) => `<meta property="og:title" content="${title}" /><div class="current-bids">\n\t${stock}\n</div>`;
@@ -131,10 +132,24 @@ test("Steam: reads listed, not listed and unclear pages", () => {
     assert.equal(result(), "not-checked");
 });
 
+test("next.backpack.tf: reads snapshots, empty ones and errors", () => {
+    assert.equal(next.parsePage(200, '{"listings":[{},{}]}').listed, 2);
+    assert.equal(next.parsePage(200, "{}").listed, 0);
+    assert.equal(next.parsePage(200, '{"message":"Invalid token"}').listed, null);
+    assert.equal(next.parsePage(429, "{}").listed, null);
+    assert.equal(next.parsePage(200, "<html>").listed, null);
+});
+
 test("Steam: Unique gear is sold only from a collection or as an exception", () => {
     const item = (defindex, name, item_class = "tf_wearable") => ({ defindex, name, item_name: name, item_class });
     const items = [item(1, "Craft Hat"), item(2, "Bat", "tf_weapon_bat"), item(3, "Case Hat"), item(4, "Old Hat"), item(5, "Earbuds"), item(6, "Key", "tool"), item(9, "Taunt", "no_entity")];
     assert.deepEqual(notOnSteam(items, { a: { items: { rare: { "Case Hat": "1" } } } }, ["Earbuds"]), [[1, 2], 4, 9]);
+});
+
+test("series numbers of cases come from the game files", () => {
+    const items = [{ defindex: 1, item_name: "The Weapons Case" }, { defindex: 2, item_name: "Mann Co. Supply Crate" }, { defindex: 3, item_name: "Hat" }];
+    const game = { 1: { static_attrs: { "set supply crate series": "93" } }, 2: { attributes: { "set supply crate series": { value: "5" } } }, 3: {} };
+    assert.deepEqual(caseSeries(items, game), { "Limited Late Summer Crate": 86, "Weapons Case": 93 });
 });
 
 test("lists what changed between two runs", () => {
@@ -152,6 +167,7 @@ test("cases are complete and unique", () => {
         assert.ok(c.backpack.path.startsWith("/stats/") && c.backpack.data.defindex && c.backpack.title, c.id);
         assert.ok(c.stn.name === null || c.stn.name, c.id);
         assert.ok(!c.stn.wrong?.includes(c.stn.name), c.id);
+        assert.ok(c.next.name === null || c.next.name, c.id);
         assert.ok(c.steam.name === null || c.steam.name, c.id);
         assert.ok(c.mannco.slug === null || (/^[a-z0-9]+(-[a-z0-9]+)*$/.test(c.mannco.slug) && c.mannco.title), c.id);
         assert.ok(!c.mannco.wrong?.includes(c.mannco.slug), c.id);
@@ -167,6 +183,7 @@ test("cases are complete and unique", () => {
     assert.ok(loadStnCases().length > 50);
     assert.ok(loadManncoCases().length > 50);
     assert.ok(loadSteamCases().length > 50);
+    assert.ok(loadNextCases().length > 50);
 });
 
 test("the map is consistent", () => {
