@@ -32,6 +32,7 @@ export function buildMap({ schemaItems, gameItems, paintkits, curated }) {
         sameItem: curated.sameItem,
         vintage: curated.vintage,
         chemistrySets: { strangifier: {}, strangifierDefault: curated.chemistrySets.strangifier.default, collectors: curated.chemistrySets.collectors },
+        stnChemistrySets: curated.stnChemistrySets, // target defindex → name on STN.tf
         paintkits: {}, // paintkit id → name
     };
 

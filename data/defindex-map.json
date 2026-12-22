@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21",
+ "generatedAt": "2026-12-22",
  "stockWeapons": {
   "0": 190,
   "1": 191,
@@ -693,6 +693,23 @@
    "default": 20006,
    "festive": 20007
   }
+ },
+ "stnChemistrySets": {
+  "103": "Camera Beard Strangifier Chemistry Set Series #1",
+  "336": "Stockbroker's Scarf Strangifier Chemistry Set Series #2",
+  "343": "Professor Speks Strangifier Chemistry Set Series #2",
+  "386": "Teddy Roosebelt Strangifier Chemistry Set Series #1",
+  "440": "Lord Cockswain's Novelty Mutton Chops and Pipe Strangifier Chemistry Set Series #2",
+  "446": "Fancy Dress Uniform Strangifier Chemistry Set Series #1",
+  "541": "Merc's Pride Scarf Strangifier Chemistry Set",
+  "643": "Sandvich Safe Strangifier Chemistry Set Series #2",
+  "645": "Outback Intellectual Strangifier Chemistry Set Series #2",
+  "707": "Boston Boom-Bringer Strangifier Chemistry Set Series #2",
+  "757": "Toss-Proof Towel Strangifier Chemistry Set Series #1",
+  "776": "Bird-Man of Aberdeen Strangifier Chemistry Set Series #1",
+  "878": "Foppish Physician Strangifier Chemistry Set Series #2",
+  "30073": "Dark Age Defender Strangifier Chemistry Set Series #2",
+  "30132": "Blood Banker Strangifier Chemistry Set Series #2"
  },
  "paintkits": {
   "0": "Red Rock Roscoe",

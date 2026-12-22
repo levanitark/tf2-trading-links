@@ -23,6 +23,12 @@
         "wrong": {
           "6526;6;uncraftable;kt-3": "title"
         }
+      },
+      "stn": {
+        "name": "Professional Killstreak Your Eternal Reward Kit",
+        "wrong": [
+          "Non-Craftable Professional Killstreak Your Eternal Reward Kit"
+        ]
       }
     },
     {
@@ -47,6 +53,9 @@
         "wrong": {
           "6523;6;uncraftable;kt-2": "title"
         }
+      },
+      "stn": {
+        "name": "Specialized Killstreak Rocket Launcher Kit"
       }
     },
     {
@@ -71,6 +80,12 @@
         "wrong": {
           "6527;6;uncraftable;kt-1": "title"
         }
+      },
+      "stn": {
+        "name": "Killstreak Rocket Launcher Kit",
+        "wrong": [
+          "Basic Killstreak Rocket Launcher Kit"
+        ]
       }
     },
     {
@@ -92,6 +107,9 @@
       "marketplace": {
         "sku": "6527;6;uncraftable;kt-1;td-38",
         "title": "Basic Killstreak Axtinguisher Kit"
+      },
+      "stn": {
+        "name": "Killstreak Axtinguisher Kit"
       }
     },
     {
@@ -112,6 +130,9 @@
       "marketplace": {
         "sku": null,
         "title": null
+      },
+      "stn": {
+        "name": null
       }
     },
     {
@@ -136,6 +157,9 @@
         "wrong": {
           "20003;6;kt-3;td-205": "title"
         }
+      },
+      "stn": {
+        "name": "Professional Killstreak Rocket Launcher Kit Fabricator"
       }
     },
     {
@@ -160,6 +184,9 @@
         "wrong": {
           "20002;6;kt-2": "title"
         }
+      },
+      "stn": {
+        "name": "Specialized Killstreak Scattergun Kit Fabricator"
       }
     },
     {
@@ -183,6 +210,9 @@
         "wrong": {
           "6522;6": "title"
         }
+      },
+      "stn": {
+        "name": "Team Captain Strangifier"
       }
     },
     {
@@ -203,6 +233,13 @@
       "marketplace": {
         "sku": "6522;6;uncraftable;td-378",
         "title": "Uncraftable Team Captain Strangifier"
+      },
+      "stn": {
+        "name": null,
+        "wrong": [
+          "Non-Craftable Team Captain Strangifier",
+          "Non-Craftable Air Strike Strangifier"
+        ]
       }
     },
     {
@@ -227,6 +264,9 @@
           "6522;6;td-594": "empty",
           "5722;6": "title"
         }
+      },
+      "stn": {
+        "name": "Phlogistinator Strangifier"
       }
     },
     {
@@ -250,6 +290,9 @@
         "wrong": {
           "6522;6;td-588": "empty"
         }
+      },
+      "stn": {
+        "name": "Pomson 6000 Strangifier"
       }
     },
     {
@@ -273,6 +316,12 @@
         "wrong": {
           "9258;5;uncraftable": "title"
         }
+      },
+      "stn": {
+        "name": "Unusual Taunt: Soldier's Requiem Unusualifier",
+        "wrong": [
+          "Non-Craftable Unusual Taunt: Soldier's Requiem Unusualifier"
+        ]
       }
     },
     {
@@ -297,6 +346,13 @@
           "20001;6;td-647;od-6522;oq-6": "empty",
           "20001;6": "title"
         }
+      },
+      "stn": {
+        "name": null,
+        "wrong": [
+          "Strangifier Chemistry Set",
+          "All-Father Strangifier Chemistry Set"
+        ]
       }
     },
     {
@@ -320,6 +376,9 @@
         "wrong": {
           "20000;6;td-541;od-6522;oq-6": "empty"
         }
+      },
+      "stn": {
+        "name": "Merc's Pride Scarf Strangifier Chemistry Set"
       }
     },
     {
@@ -343,6 +402,9 @@
         "wrong": {
           "20001;6;td-30132;od-6522;oq-6": "empty"
         }
+      },
+      "stn": {
+        "name": "Blood Banker Strangifier Chemistry Set Series #2"
       }
     },
     {
@@ -365,6 +427,12 @@
         "wrong": {
           "20001;6;od-220;oq-14": "empty"
         }
+      },
+      "stn": {
+        "name": null,
+        "wrong": [
+          "Collector's Shortstop Chemistry Set"
+        ]
       }
     },
     {
@@ -384,6 +452,9 @@
       "marketplace": {
         "sku": "20007;6;od-659;oq-14",
         "title": "Festive Flame Thrower Chemistry Set"
+      },
+      "stn": {
+        "name": null
       }
     },
     {
@@ -407,6 +478,13 @@
         "wrong": {
           "5022;6": "title"
         }
+      },
+      "stn": {
+        "name": "Mann Co. Supply Crate Series #1",
+        "wrong": [
+          "Mann Co. Supply Crate #1",
+          "Mann Co. Supply Crate"
+        ]
       }
     },
     {
@@ -430,6 +508,9 @@
         "wrong": {
           "5022;6;c71": "empty"
         }
+      },
+      "stn": {
+        "name": "Mann Co. Supply Crate Series #71"
       }
     },
     {
@@ -453,6 +534,9 @@
         "wrong": {
           "5022;6;c45": "empty"
         }
+      },
+      "stn": {
+        "name": "Mann Co. Supply Crate Series #45"
       }
     },
     {
@@ -476,6 +560,9 @@
         "wrong": {
           "5734;6": "title"
         }
+      },
+      "stn": {
+        "name": "Mann Co. Supply Munition Series #82"
       }
     },
     {
@@ -499,6 +586,9 @@
         "wrong": {
           "5734;6;c90": "empty"
         }
+      },
+      "stn": {
+        "name": "Mann Co. Supply Munition Series #90"
       }
     },
     {
@@ -519,6 +609,9 @@
       "marketplace": {
         "sku": "5068;6;c30",
         "title": "Salvaged Mann Co. Supply Crate #30"
+      },
+      "stn": {
+        "name": "Salvaged Mann Co. Supply Crate Series #30"
       }
     },
     {
@@ -539,6 +632,67 @@
       "marketplace": {
         "sku": "5660;6;c60",
         "title": "Select Reserve Mann Co. Supply Crate #60"
+      },
+      "stn": {
+        "name": "Select Reserve Mann Co. Supply Crate Series #60"
+      }
+    },
+    {
+      "id": "crate-strongbox",
+      "backpack": {
+        "path": "/stats/Unique/Mann%20Co.%20Strongbox/Tradable/Craftable/81",
+        "title": "Mann Co. Strongbox #81",
+        "data": {
+          "defindex": "5719",
+          "quality": "6",
+          "priceindex": "81",
+          "craftable": "1",
+          "crate": "81",
+          "name": "Mann Co. Strongbox",
+          "base_name": "Mann Co. Strongbox"
+        }
+      },
+      "stn": {
+        "name": "Mann Co. Strongbox Series #81",
+        "wrong": [
+          "Mann Co. Strongbox"
+        ]
+      }
+    },
+    {
+      "id": "crate-stockpile",
+      "backpack": {
+        "path": "/stats/Unique/Mann%20Co.%20Stockpile%20Crate/Tradable/Craftable",
+        "title": "Mann Co. Stockpile Crate",
+        "data": {
+          "defindex": "5737",
+          "quality": "6",
+          "priceindex": "0",
+          "craftable": "1",
+          "name": "Mann Co. Stockpile Crate",
+          "base_name": "Mann Co. Stockpile Crate"
+        }
+      },
+      "stn": {
+        "name": "Mann Co. Stockpile Crate"
+      }
+    },
+    {
+      "id": "case-cosmetic",
+      "backpack": {
+        "path": "/stats/Unique/Rainy%20Day%20Cosmetic%20Case/Tradable/Craftable",
+        "title": "Rainy Day Cosmetic Case",
+        "data": {
+          "defindex": "5867",
+          "quality": "6",
+          "priceindex": "0",
+          "craftable": "1",
+          "name": "Rainy Day Cosmetic Case",
+          "base_name": "Rainy Day Cosmetic Case"
+        }
+      },
+      "stn": {
+        "name": "Rainy Day Cosmetic Case"
       }
     },
     {
@@ -561,6 +715,9 @@
         "wrong": {
           "18;11": "empty"
         }
+      },
+      "stn": {
+        "name": "Strange Rocket Launcher"
       }
     },
     {
@@ -583,6 +740,9 @@
         "wrong": {
           "10;11": "empty"
         }
+      },
+      "stn": {
+        "name": "Strange Shotgun"
       }
     },
     {
@@ -605,6 +765,9 @@
         "wrong": {
           "23;11": "empty"
         }
+      },
+      "stn": {
+        "name": "Strange Pistol"
       }
     },
     {
@@ -627,6 +790,9 @@
         "wrong": {
           "29;11": "empty"
         }
+      },
+      "stn": {
+        "name": "Strange Medi Gun"
       }
     },
     {
@@ -649,6 +815,9 @@
         "wrong": {
           "30;11": "empty"
         }
+      },
+      "stn": {
+        "name": "Strange Invis Watch"
       }
     },
     {
@@ -671,6 +840,9 @@
         "wrong": {
           "735;11": "empty"
         }
+      },
+      "stn": {
+        "name": "Strange Sapper"
       }
     },
     {
@@ -693,6 +865,9 @@
         "wrong": {
           "25;11": "empty"
         }
+      },
+      "stn": {
+        "name": "Strange Construction PDA"
       }
     },
     {
@@ -715,6 +890,9 @@
         "wrong": {
           "13;11": "empty"
         }
+      },
+      "stn": {
+        "name": "Strange Scattergun"
       }
     },
     {
@@ -734,6 +912,9 @@
       "marketplace": {
         "sku": "194;11",
         "title": "Strange Knife"
+      },
+      "stn": {
+        "name": "Strange Knife"
       }
     },
     {
@@ -758,6 +939,12 @@
         "wrong": {
           "18;11;australium;kt-3": "empty"
         }
+      },
+      "stn": {
+        "name": null,
+        "wrong": [
+          "Strange Professional Killstreak Australium Rocket Launcher"
+        ]
       }
     },
     {
@@ -779,6 +966,12 @@
       "marketplace": {
         "sku": "200;11;kt-3;festive",
         "title": "Professional Strange Festivized Scattergun"
+      },
+      "stn": {
+        "name": null,
+        "wrong": [
+          "Strange Professional Killstreak Rocket Launcher"
+        ]
       }
     },
     {
@@ -799,6 +992,13 @@
       "marketplace": {
         "sku": "200;6;festive",
         "title": "Festivized Scattergun"
+      },
+      "stn": {
+        "name": null,
+        "wrong": [
+          "Festivized Scattergun",
+          "Strange Festivized Rocket Launcher"
+        ]
       }
     },
     {
@@ -818,6 +1018,9 @@
       "marketplace": {
         "sku": "1071;11",
         "title": "Strange Golden Frying Pan"
+      },
+      "stn": {
+        "name": "Strange Golden Frying Pan"
       }
     },
     {
@@ -837,6 +1040,9 @@
       "marketplace": {
         "sku": "205;14",
         "title": "Collector's Rocket Launcher"
+      },
+      "stn": {
+        "name": "Collector's Rocket Launcher"
       }
     },
     {
@@ -859,6 +1065,9 @@
         "wrong": {
           "810;1": "empty"
         }
+      },
+      "stn": {
+        "name": "Genuine Red-Tape Recorder"
       }
     },
     {
@@ -881,6 +1090,9 @@
         "wrong": {
           "30720;1": "empty"
         }
+      },
+      "stn": {
+        "name": "Genuine Arkham Cowl"
       }
     },
     {
@@ -903,6 +1115,9 @@
         "wrong": {
           "831;6": "empty"
         }
+      },
+      "stn": {
+        "name": "The Red-Tape Recorder"
       }
     },
     {
@@ -925,6 +1140,9 @@
         "wrong": {
           "833;11": "empty"
         }
+      },
+      "stn": {
+        "name": "Strange Flying Guillotine"
       }
     },
     {
@@ -947,6 +1165,9 @@
         "wrong": {
           "294;3": "empty"
         }
+      },
+      "stn": {
+        "name": "Vintage Lugermorph"
       }
     },
     {
@@ -969,6 +1190,9 @@
         "wrong": {
           "2093;6": "empty"
         }
+      },
+      "stn": {
+        "name": "Name Tag"
       }
     },
     {
@@ -991,6 +1215,9 @@
         "wrong": {
           "743;6": "empty"
         }
+      },
+      "stn": {
+        "name": "Pyrovision Goggles"
       }
     },
     {
@@ -1016,6 +1243,9 @@
           "23;15;w3;pk0": "empty",
           "209;15;w3;pk0": "empty"
         }
+      },
+      "stn": {
+        "name": "Red Rock Roscoe Pistol (Field-Tested)"
       }
     },
     {
@@ -1037,6 +1267,9 @@
       "marketplace": {
         "sku": "15013;11;w3;pk0",
         "title": "Strange Red Rock Roscoe Pistol (Field-Tested)"
+      },
+      "stn": {
+        "name": "Strange Red Rock Roscoe Pistol (Field-Tested)"
       }
     },
     {
@@ -1059,6 +1292,12 @@
       "marketplace": {
         "sku": "15013;11;w3;pk0;kt-3",
         "title": "Professional Strange Red Rock Roscoe Pistol (Field-Tested)"
+      },
+      "stn": {
+        "name": null,
+        "wrong": [
+          "Strange Professional Killstreak Red Rock Roscoe Pistol (Field-Tested)"
+        ]
       }
     },
     {
@@ -1081,6 +1320,9 @@
       "marketplace": {
         "sku": "15013;5;u701;w3;pk0",
         "title": "★Hot Red Rock Roscoe Pistol (Field-Tested)"
+      },
+      "stn": {
+        "name": "Unusual Hot Red Rock Roscoe Pistol (Field-Tested)"
       }
     },
     {
@@ -1102,6 +1344,9 @@
       "marketplace": {
         "sku": "205;15;w3;pk201",
         "title": "Quack Canvassed Rocket Launcher (Field-Tested)"
+      },
+      "stn": {
+        "name": "Quack Canvassed Rocket Launcher (Field-Tested)"
       }
     },
     {
@@ -1127,6 +1372,9 @@
           "9536;15;w3;pk102": "title",
           "17102;15;w3;pk102": "title"
         }
+      },
+      "stn": {
+        "name": "Wrapped Reviver Mk.II War Paint (Field-Tested)"
       }
     },
     {
@@ -1151,6 +1399,9 @@
         "wrong": {
           "16200;15;w3;pk200": "title"
         }
+      },
+      "stn": {
+        "name": "Bloom Buffed War Paint (Field-Tested)"
       }
     },
     {
@@ -1172,6 +1423,9 @@
       "marketplace": {
         "sku": "16102;11;w3;pk102",
         "title": "Strange Wrapped Reviver Mk.II War Paint (Field-Tested)"
+      },
+      "stn": {
+        "name": "Strange Wrapped Reviver Mk.II War Paint (Field-Tested)"
       }
     },
     {
@@ -1195,6 +1449,31 @@
         "wrong": {
           "378;5": "title"
         }
+      },
+      "stn": {
+        "name": "Unusual Burning Flames Team Captain",
+        "wrong": [
+          "Unusual Team Captain"
+        ]
+      }
+    },
+    {
+      "id": "unusual-haunted-effect",
+      "backpack": {
+        "path": "/stats/Unusual/Team%20Captain/Tradable/Craftable/8",
+        "title": "Haunted Ghosts Team Captain",
+        "data": {
+          "defindex": "378",
+          "quality": "5",
+          "effect_id": "8",
+          "priceindex": "8",
+          "craftable": "1",
+          "name": "Team Captain",
+          "base_name": "Team Captain"
+        }
+      },
+      "stn": {
+        "name": "Unusual Haunted Ghosts Team Captain"
       }
     },
     {
@@ -1216,6 +1495,13 @@
       "marketplace": {
         "sku": "378;5;u13;strange",
         "title": "Strange Burning Flames Team Captain"
+      },
+      "stn": {
+        "name": null,
+        "wrong": [
+          "Strange Unusual Burning Flames Team Captain",
+          "Strange Burning Flames Team Captain"
+        ]
       }
     },
     {
@@ -1236,6 +1522,9 @@
       "marketplace": {
         "sku": "30673;5;u3015",
         "title": "Infernal Flames Taunt: Soldier's Requiem"
+      },
+      "stn": {
+        "name": "Unusual Infernal Flames Taunt: Soldier's Requiem"
       }
     },
     {
@@ -1255,6 +1544,27 @@
       "marketplace": {
         "sku": "99;3",
         "title": "Vintage Tyrant's Helm"
+      },
+      "stn": {
+        "name": "Vintage Tyrant's Helm"
+      }
+    },
+    {
+      "id": "strange-vintage-tyrolean",
+      "backpack": {
+        "path": "/stats/Strange/Vintage%20Tyrolean/Tradable/Craftable",
+        "title": "Strange Vintage Tyrolean",
+        "data": {
+          "defindex": "101",
+          "quality": "11",
+          "priceindex": "0",
+          "craftable": "1",
+          "name": "Vintage Tyrolean",
+          "base_name": "Vintage Tyrolean"
+        }
+      },
+      "stn": {
+        "name": "Strange Vintage Tyrolean"
       }
     },
     {
@@ -1275,6 +1585,13 @@
       "marketplace": {
         "sku": "358;1;strange",
         "title": "Genuine Strange Dread Knot"
+      },
+      "stn": {
+        "name": null,
+        "wrong": [
+          "Strange Genuine Dread Knot",
+          "Genuine Strange Dread Knot"
+        ]
       }
     },
     {
@@ -1294,6 +1611,27 @@
       "marketplace": {
         "sku": "30300;13",
         "title": "Haunted Haunted Hat"
+      },
+      "stn": {
+        "name": "Haunted Haunted Hat"
+      }
+    },
+    {
+      "id": "haunted-metal-scrap",
+      "backpack": {
+        "path": "/stats/Unique/Haunted%20Metal%20Scrap/Tradable/Craftable",
+        "title": "Haunted Metal Scrap",
+        "data": {
+          "defindex": "267",
+          "quality": "6",
+          "priceindex": "0",
+          "craftable": "1",
+          "name": "Haunted Metal Scrap",
+          "base_name": "Haunted Metal Scrap"
+        }
+      },
+      "stn": {
+        "name": "Haunted Metal Scrap"
       }
     },
     {
@@ -1313,6 +1651,12 @@
       "marketplace": {
         "sku": "378;9",
         "title": "Self-Made Team Captain"
+      },
+      "stn": {
+        "name": null,
+        "wrong": [
+          "Self-Made Team Captain"
+        ]
       }
     },
     {
@@ -1332,6 +1676,27 @@
       "marketplace": {
         "sku": "378;6;uncraftable",
         "title": "Uncraftable Team Captain"
+      },
+      "stn": {
+        "name": "Non-Craftable Team Captain"
+      }
+    },
+    {
+      "id": "uncraftable-strange",
+      "backpack": {
+        "path": "/stats/Strange/Air%20Strike/Tradable/Non-Craftable",
+        "title": "Non-Craftable Strange Air Strike",
+        "data": {
+          "defindex": "1104",
+          "quality": "11",
+          "priceindex": "0",
+          "craftable": "0",
+          "name": "Air Strike",
+          "base_name": "Air Strike"
+        }
+      },
+      "stn": {
+        "name": "Non-Craftable Strange Air Strike"
       }
     },
     {
@@ -1351,6 +1716,9 @@
       "marketplace": {
         "sku": "5021;6",
         "title": "Mann Co. Supply Crate Key"
+      },
+      "stn": {
+        "name": "Mann Co. Supply Crate Key"
       }
     },
     {
@@ -1370,6 +1738,9 @@
       "marketplace": {
         "sku": "725;6;uncraftable",
         "title": "Uncraftable Tour of Duty Ticket"
+      },
+      "stn": {
+        "name": "Non-Craftable Tour of Duty Ticket"
       }
     },
     {
@@ -1389,6 +1760,12 @@
       "marketplace": {
         "sku": "5039;6",
         "title": "Paint: An Extraordinary Abundance of Tinge"
+      },
+      "stn": {
+        "name": "An Extraordinary Abundance of Tinge",
+        "wrong": [
+          "Paint: An Extraordinary Abundance of Tinge"
+        ]
       }
     },
     {
@@ -1408,6 +1785,9 @@
       "marketplace": {
         "sku": "6054;6",
         "title": "Strange Part: Killstreaks Ended"
+      },
+      "stn": {
+        "name": "Strange Part: Killstreaks Ended"
       }
     }
   ]

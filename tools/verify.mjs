@@ -2,38 +2,62 @@
 //
 //   npm run verify                      writes out/verify-marketplace.js
 //   npm run verify -- --sweep           same, for every skin, war paint and crate in the map
+//   npm run verify -- --stn             writes out/verify-stn.js
 //   npm run verify -- report.json       saves the result to status/ and lists what changed
 //
-// Marketplace.tf turns away scripts, so the check runs in a normal browser tab: open
-// https://marketplace.tf, paste the generated file into the DevTools console, then save the
-// report it prints. It makes 4 requests at a time.
+// The sites turn away scripts, so the check runs in a normal browser tab: open the site, paste the
+// generated file into the DevTools console, then save the report it prints. It makes 4 requests at
+// a time on Marketplace.tf, and one at a time with a pause on STN.tf.
 
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from "fs";
-import { parsePage, evaluate } from "../lib/marketplace.js";
-import { loadCases, sweepCases } from "../lib/cases.js";
+import * as marketplace from "../lib/marketplace.js";
+import * as stn from "../lib/stn.js";
+import { loadCases, loadStnCases, sweepCases } from "../lib/cases.js";
 
 const root = new URL("../", import.meta.url);
 
-export function browserScript(cases, kind) {
+const SITES = {
+    marketplace: {
+        ...marketplace,
+        home: "https://marketplace.tf",
+        workers: 4,
+        pause: 0,
+        pagesOf: c => [c.sku, ...Object.keys(c.wrong ?? {})],
+        pageUrl: sku => "https://marketplace.tf/items/tf2/" + sku,
+    },
+    stn: {
+        ...stn,
+        home: "https://stntrading.eu",
+        workers: 1,
+        pause: 800,
+        pagesOf: c => [c.key, ...c.wrong].filter(name => name !== null),
+        pageUrl: name => "https://stntrading.eu/item/tf2/" + name.split(" ").map(encodeURIComponent).join("+"),
+    },
+};
+
+export function browserScript(cases, kind, site = "marketplace") {
+    const { parsePage, evaluate, workers, pause, pagesOf, pageUrl } = SITES[site];
     return `(async () => {
 ${parsePage}
 ${evaluate}
 const kind = ${JSON.stringify(kind)};
 const cases = ${JSON.stringify(cases)};
-const queue = [...new Set(cases.flatMap(c => [c.sku, ...Object.keys(c.wrong ?? {})]))];
+const queue = ${JSON.stringify([...new Set(cases.flatMap(pagesOf))])};
+const pageUrl = ${pageUrl};
 const total = queue.length;
 const pages = {};
 let blocked = 0;
-await Promise.all([0, 1, 2, 3].map(async () => {
+await Promise.all(Array.from({ length: ${workers} }, async () => {
     while (queue.length && blocked < 5) {
-        const sku = queue.shift();
+        const key = queue.shift();
         try {
-            const res = await fetch("https://marketplace.tf/items/tf2/" + sku);
-            pages[sku] = parsePage(res.status, await res.text());
+            const res = await fetch(pageUrl(key));
+            pages[key] = parsePage(res.status, await res.text());
             if (res.status === 403 || res.status === 429) blocked++;
         } catch {
-            pages[sku] = { status: 0, title: null, available: null };
+            pages[key] = { status: 0, title: null };
         }
+        await new Promise(resolve => setTimeout(resolve, ${pause}));
     }
 }));
 const results = evaluate(cases, pages);
@@ -41,7 +65,7 @@ const counts = {};
 for (const r of results) counts[r.result] = (counts[r.result] ?? 0) + 1;
 const noStock = results.filter(r => r.result === "no-stock").map(r => r.id);
 const problems = results.filter(r => r.result === "fail" || r.result === "not-checked");
-globalThis.tradingLinksReport = JSON.stringify({ site: "marketplace", kind, checkedAt: new Date().toISOString(), counts, problems, noStock }, null, 1);
+globalThis.tradingLinksReport = JSON.stringify({ site: ${JSON.stringify(site)}, kind, checkedAt: new Date().toISOString(), counts, problems, noStock }, null, 1);
 console.table(problems.map(r => ({ ...r, notes: r.notes.join("; ") })));
 console.log(Object.keys(pages).length + " of " + total + " pages read.", counts, "Run copy(tradingLinksReport) and save it as report.json.");
 return counts;
@@ -63,8 +87,8 @@ export function changes(before, after) {
 
 function save(file) {
     const report = JSON.parse(readFileSync(file, "utf8"));
-    if (report.site !== "marketplace" || !["cases", "sweep"].includes(report.kind) || !Array.isArray(report.problems) || !Array.isArray(report.noStock)) throw new Error(`${file} is not a verify report`);
-    const target = new URL(`status/marketplace-${report.kind}.json`, root);
+    if (!Object.hasOwn(SITES, report.site) || !["cases", "sweep"].includes(report.kind) || !Array.isArray(report.problems) || !Array.isArray(report.noStock)) throw new Error(`${file} is not a verify report`);
+    const target = new URL(`status/${report.site}-${report.kind}.json`, root);
     const before = existsSync(target) ? JSON.parse(readFileSync(target, "utf8")) : null;
     for (const line of changes(before, report)) console.log("changed  " + line);
     for (const r of report.problems) console.log(`${r.result.padEnd(12)}${r.id}: ${r.notes.join("; ")}`);
@@ -79,12 +103,14 @@ if (import.meta.main) {
     if (file) {
         save(file);
     } else {
+        const site = args.includes("--stn") ? "stn" : "marketplace";
+        if (site === "stn" && args.includes("--sweep")) throw new Error("--sweep is for Marketplace.tf only");
         const kind = args.includes("--sweep") ? "sweep" : "cases";
-        const cases = kind === "sweep" ? sweepCases() : loadCases();
+        const cases = site === "stn" ? loadStnCases() : kind === "sweep" ? sweepCases() : loadCases();
         mkdirSync(new URL("out/", root), { recursive: true });
-        writeFileSync(new URL("out/verify-marketplace.js", root), browserScript(cases, kind));
-        console.log(`Wrote out/verify-marketplace.js (${cases.length} items).`);
-        console.log("Open https://marketplace.tf, paste the file into the DevTools console, and save the report.");
+        writeFileSync(new URL(`out/verify-${site}.js`, root), browserScript(cases, kind, site));
+        console.log(`Wrote out/verify-${site}.js (${cases.length} items).`);
+        console.log(`Open ${SITES[site].home}, paste the file into the DevTools console, and save the report.`);
         console.log("Then run: npm run verify -- report.json");
     }
 }

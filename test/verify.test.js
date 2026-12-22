@@ -2,7 +2,8 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "fs";
 import { parsePage, evaluate } from "../lib/marketplace.js";
-import { loadCases, sweepCases } from "../lib/cases.js";
+import * as stn from "../lib/stn.js";
+import { loadCases, loadStnCases, sweepCases } from "../lib/cases.js";
 import { browserScript, changes } from "../tools/verify.mjs";
 
 const read = file => JSON.parse(readFileSync(new URL(`../data/${file}`, import.meta.url), "utf8"));
@@ -39,6 +40,39 @@ test("the browser script runs on its own", async () => {
     delete globalThis.tradingLinksReport;
 });
 
+test("STN: reads found, missing and unreadable pages", () => {
+    const stnHtml = title => `<title>\n${title} </title><script>itemData = {"itemName":"x"}</script>`;
+    assert.deepEqual(stn.parsePage(200, stnHtml("Tyrant&#039;s Helm")), { status: 200, title: "Tyrant's Helm", found: true });
+    assert.deepEqual(stn.parsePage(200, "<title>Item not found!</title>"), { status: 200, title: null, found: false });
+    for (const [status, body] of [[403, "<title>Captcha</title>"], [200, "<title>Captcha</title>"], [200, ""]]) {
+        assert.equal(stn.parsePage(status, body).found, null);
+    }
+});
+
+test("STN: results", () => {
+    const found = title => ({ status: 200, title, found: true });
+    const missing = { status: 200, title: null, found: false };
+    const result = (key, pages, wrong) => stn.evaluate([{ id: "x", key, wrong }], pages)[0].result;
+    assert.equal(result("Bat", { Bat: found("Bat") }), "ok");
+    assert.equal(result("Hot Case", { "Hot Case": found("The Hot Case") }), "ok");
+    assert.equal(result("Killstreak Bat Kit", { "Killstreak Bat Kit": found("Killstreak Bat Kit With Hot Rod") }), "ok");
+    assert.equal(result("Bat", { Bat: found("Bat With Hot Rod") }), "fail");
+    assert.equal(result("Bat", { Bat: missing }), "no-stock");
+    assert.equal(result("Bat", {}), "not-checked");
+    assert.equal(result(null, { Ball: missing }, ["Ball"]), "ok");
+    assert.equal(result(null, { Ball: found("Ball") }, ["Ball"]), "fail");
+    assert.equal(result(null, {}, ["Ball"]), "not-checked");
+});
+
+test("STN: the browser script runs on its own", async () => {
+    const requested = [];
+    const fetch = async url => (requested.push(url), { status: 200, text: async () => '<title>Crate Series #1</title>itemName' });
+    const run = new Function("fetch", "console", "setTimeout", `return ${browserScript([{ id: "x", key: "Crate Series #1", wrong: [] }], "cases", "stn")}`);
+    assert.deepEqual(await run(fetch, { table() {}, log() {} }, resolve => resolve()), { ok: 1 });
+    assert.deepEqual(requested, ["https://stntrading.eu/item/tf2/Crate+Series+%231"]);
+    delete globalThis.tradingLinksReport;
+});
+
 test("lists what changed between two runs", () => {
     const ok = { problems: [], noStock: [] };
     const failed = { problems: [{ id: "x", result: "fail", notes: [] }], noStock: ["y"] };
@@ -52,7 +86,9 @@ test("cases are complete and unique", () => {
     assert.equal(new Set(cases.map(c => c.id)).size, cases.length);
     for (const c of cases) {
         assert.ok(c.backpack.path.startsWith("/stats/") && c.backpack.data.defindex && c.backpack.title, c.id);
-        if (c.marketplace.sku === null) continue;
+        assert.ok(c.stn.name === null || c.stn.name, c.id);
+        assert.ok(!c.stn.wrong?.includes(c.stn.name), c.id);
+        if (!c.marketplace || c.marketplace.sku === null) continue;
         assert.match(c.marketplace.sku, /^\d+;\d+(;[a-z]+-?\d*)*$/, c.id);
         assert.ok(c.marketplace.title, c.id);
         for (const [sku, reason] of Object.entries(c.marketplace.wrong ?? {})) {
@@ -60,7 +96,8 @@ test("cases are complete and unique", () => {
             assert.ok(["title", "empty"].includes(reason), c.id);
         }
     }
-    assert.equal(loadCases().length, cases.length - 1); // the kit without a target has no page
+    assert.equal(loadCases().length, cases.filter(c => c.marketplace).length - 1); // the kit without a target has no page
+    assert.ok(loadStnCases().length > 50);
 });
 
 test("the map is consistent", () => {

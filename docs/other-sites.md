@@ -16,26 +16,6 @@ Checked 2026-12-22 on about 40 codes, through the API. Same defindexes as Market
 It doesn't have every item: no Chemistry Set, Team Captain Strangifier or Professional Rocket Launcher
 Fabricator was found under any code tried.
 
-## STN.tf
-
-    https://stntrading.eu/item/tf2/<name with + for spaces>
-
-Checked 2026-12-22 on 14 names. An unknown item gives HTTP 200 with the title "Item not found!".
-
-| Name | Result |
-|---|---|
-| `Team Captain`, `The Team Captain` | both work |
-| `Non-Craftable Team Captain` | works |
-| `Red Rock Roscoe Pistol (Factory New)` | works |
-| `Professional Killstreak Your Eternal Reward Kit` | works, and redirects to one with a sheen and killstreaker |
-| `Non-Craftable Professional Killstreak Your Eternal Reward Kit` | **not found**: leave out "Non-Craftable" for kits |
-| `Professional Killstreak Rocket Launcher Kit Fabricator` | works, also redirects |
-| `Strange Unusual Burning Flames Team Captain` | **not found** |
-| `Team Captain Strangifier` | **not found** |
-| `Mann Co. Supply Crate #1` | **not found** |
-
-Still open: whether the last three have another name there or simply aren't sold.
-
 ## Not verified
 
 | Site | Format in use | Notes |

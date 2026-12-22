@@ -1,5 +1,5 @@
 {
-  "about": "Facts the game files don't state. Checked against live Marketplace.tf stock on 2026-12-22. tools/update-data.mjs merges them into defindex-map.json.",
+  "about": "Facts the game files don't state. Checked against live Marketplace.tf stock and STN.tf's item list on 2026-12-22. tools/update-data.mjs merges them into defindex-map.json.",
   "crateSeries": {
     "5022": {
       "5022": [1, 3, 7, 12, 13, 18, 19, 23, 26, 31, 34, 39, 43, 47, 54, 57, 75],
@@ -25,5 +25,22 @@
       "20009": [30377, 30371, 30353, 30344, 30348, 30361, 30372, 30367, 30357, 30375, 30350, 30341, 30369, 30349, 30379, 30343, 30338, 30356, 30342, 30378, 30359, 30363, 30339, 30362, 30345, 30352, 30360, 30354, 30374, 30366, 30347, 30365, 30355, 30358, 30340, 30351, 30376, 30373, 30346, 30336, 30337, 30368, 30364]
     },
     "collectors": { "default": 20006, "festive": 20007 }
+  },
+  "stnChemistrySets": {
+    "103": "Camera Beard Strangifier Chemistry Set Series #1",
+    "336": "Stockbroker's Scarf Strangifier Chemistry Set Series #2",
+    "343": "Professor Speks Strangifier Chemistry Set Series #2",
+    "386": "Teddy Roosebelt Strangifier Chemistry Set Series #1",
+    "440": "Lord Cockswain's Novelty Mutton Chops and Pipe Strangifier Chemistry Set Series #2",
+    "446": "Fancy Dress Uniform Strangifier Chemistry Set Series #1",
+    "541": "Merc's Pride Scarf Strangifier Chemistry Set",
+    "643": "Sandvich Safe Strangifier Chemistry Set Series #2",
+    "645": "Outback Intellectual Strangifier Chemistry Set Series #2",
+    "707": "Boston Boom-Bringer Strangifier Chemistry Set Series #2",
+    "757": "Toss-Proof Towel Strangifier Chemistry Set Series #1",
+    "776": "Bird-Man of Aberdeen Strangifier Chemistry Set Series #1",
+    "878": "Foppish Physician Strangifier Chemistry Set Series #2",
+    "30073": "Dark Age Defender Strangifier Chemistry Set Series #2",
+    "30132": "Blood Banker Strangifier Chemistry Set Series #2"
   }
 }
